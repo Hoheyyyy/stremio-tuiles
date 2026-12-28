@@ -28,7 +28,7 @@ for t,k,l in (('movie','films','Films'),('series','series','Séries')):
         metas.append(m)
         url=f'stremio:///discover/{quote(CAT if c else CINE,safe="")}/{t}/{c or "top"}'
         w(f'meta/movie/{tid}.json',{'meta':{**m,'links':[dict(name=f'Voir les {l.lower()}',category='Ouvrir',url=url)]}})
-        w(f'stream/movie/{tid}.json',{'streams':[dict(name=n,title=f'Voir les {l.lower()}',description=f'Voir les {l.lower()}',externalUrl=url)]})
+        w(f'stream/movie/{tid}.json',{'streams':[dict(name=n,description=f'Voir les {l.lower()}',externalUrl=url)]})
     w(f'catalog/{t}/plateformes-{k}.json',{'metas':metas})
 w('manifest.json',dict(id='perso.tuiles.plateformes',version='1.1.0',name='Tuiles plateformes',description='Films et séries, une tuile par plateforme.',
  resources=['catalog',dict(name='meta',types=['movie'],idPrefixes=['tuile_']),dict(name='stream',types=['movie'],idPrefixes=['tuile_'])],types=['movie','series'],idPrefixes=['tuile_'],
