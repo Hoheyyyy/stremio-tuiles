@@ -1,0 +1,10 @@
+{
+ "streams": [
+  {
+   "name": "Disney+",
+   "title": "Voir les films",
+   "description": "Voir les films",
+   "externalUrl": "stremio:///discover/https%3A%2F%2F7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club%2FbmZ4LGRucCxhbXAsaGJtLGF0cCxjcGQ6OkZSOjE3OTg0OTI4MjAyNjc6MDowOg%253D%253D%2Fmanifest.json/movie/dnp"
+  }
+ ]
+}

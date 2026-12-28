@@ -1,0 +1,46 @@
+{
+ "id": "perso.tuiles.plateformes",
+ "version": "1.1.0",
+ "name": "Tuiles plateformes",
+ "description": "Films et séries, une tuile par plateforme.",
+ "resources": [
+  "catalog",
+  {
+   "name": "meta",
+   "types": [
+    "movie"
+   ],
+   "idPrefixes": [
+    "tuile_"
+   ]
+  },
+  {
+   "name": "stream",
+   "types": [
+    "movie"
+   ],
+   "idPrefixes": [
+    "tuile_"
+   ]
+  }
+ ],
+ "types": [
+  "movie",
+  "series"
+ ],
+ "idPrefixes": [
+  "tuile_"
+ ],
+ "catalogs": [
+  {
+   "type": "movie",
+   "id": "plateformes-films",
+   "name": "Plateformes"
+  },
+  {
+   "type": "series",
+   "id": "plateformes-series",
+   "name": "Plateformes"
+  }
+ ]
+}

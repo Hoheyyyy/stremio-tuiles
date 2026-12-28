@@ -13,16 +13,23 @@ def img(p,name,a,b,W,H,size):
     for y in range(H): d.line([(0,y),(W,y)],fill=tuple(int(a[i]+(b[i]-a[i])*y/H) for i in range(3)))
     if name: d.text((W/2,H/2),name,font=ImageFont.truetype(FONT,size),fill='white',anchor='mm')
     os.makedirs('img',exist_ok=True); im.save(p,optimize=True)
-metas=[]
+CINE="https://v3-cinemeta.strem.io/manifest.json"
+P.append(("autres","Autres",None,"#0f7a55","#03251a"))
+os.makedirs('addon',exist_ok=True); os.chdir('addon')
 for id,n,c,a,b in P:
     img(f'img/{id}.png',n,a,b,640,360,84); img(f'img/{id}-fond.png','',a,b,1280,720,10)
-    prev=dict(id=f'tuile_{id}',type='movie',name=n,poster=f'{BASE}/img/{id}.png',posterShape='landscape',background=f'{BASE}/img/{id}-fond.png',description=f'Films et séries disponibles sur {n} en France.')
-    metas.append(prev)
-    u=lambda t:f'stremio:///discover/{quote(CAT,safe="")}/{t}/{c}'
-    links=[dict(name=l,category='Ouvrir',url=u(t)) for l,t in(('Films','movie'),('Séries','series'))]
-    w(f'meta/movie/tuile_{id}.json',{'meta':{**prev,'links':links}})
-    w(f'stream/movie/tuile_{id}.json',{'streams':[dict(name=n,title=l['name'],description=l['name'],externalUrl=l['url']) for l in links]})
-w('catalog/movie/plateformes.json',{'metas':metas})
-w('manifest.json',dict(id='perso.tuiles.plateformes',version='1.0.0',name='Tuiles plateformes',description='Une tuile par plateforme, qui ouvre son catalogue.',
- resources=['catalog',dict(name='meta',types=['movie'],idPrefixes=['tuile_']),dict(name='stream',types=['movie'],idPrefixes=['tuile_'])],types=['movie'],idPrefixes=['tuile_'],
- catalogs=[dict(type='movie',id='plateformes',name='Plateformes')]))
+for t,k,l in (('movie','films','Films'),('series','series','Séries')):
+    metas=[]
+    for id,n,c,a,b in P:
+        tid=f'tuile_{k}_{id}'
+        # Type "movie" partout : la page s'ouvre alors directement sur le lien du catalogue.
+        m=dict(id=tid,type='movie',name=n,poster=f'{BASE}/img/{id}.png',posterShape='landscape',background=f'{BASE}/img/{id}-fond.png',
+          description=f'{l} disponibles sur {n} en France.' if c else f'{l} populaires, toutes plateformes confondues.')
+        metas.append(m)
+        url=f'stremio:///discover/{quote(CAT if c else CINE,safe="")}/{t}/{c or "top"}'
+        w(f'meta/movie/{tid}.json',{'meta':{**m,'links':[dict(name=f'Voir les {l.lower()}',category='Ouvrir',url=url)]}})
+        w(f'stream/movie/{tid}.json',{'streams':[dict(name=n,title=f'Voir les {l.lower()}',description=f'Voir les {l.lower()}',externalUrl=url)]})
+    w(f'catalog/{t}/plateformes-{k}.json',{'metas':metas})
+w('manifest.json',dict(id='perso.tuiles.plateformes',version='1.1.0',name='Tuiles plateformes',description='Films et séries, une tuile par plateforme.',
+ resources=['catalog',dict(name='meta',types=['movie'],idPrefixes=['tuile_']),dict(name='stream',types=['movie'],idPrefixes=['tuile_'])],types=['movie','series'],idPrefixes=['tuile_'],
+ catalogs=[dict(type='movie',id='plateformes-films',name='Plateformes'),dict(type='series',id='plateformes-series',name='Plateformes')]))

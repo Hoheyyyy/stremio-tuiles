@@ -1,0 +1,67 @@
+{
+ "metas": [
+  {
+   "id": "tuile_series_netflix",
+   "type": "movie",
+   "name": "Netflix",
+   "poster": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/addon/img/netflix.png",
+   "posterShape": "landscape",
+   "background": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/addon/img/netflix-fond.png",
+   "description": "Séries disponibles sur Netflix en France."
+  },
+  {
+   "id": "tuile_series_disney",
+   "type": "movie",
+   "name": "Disney+",
+   "poster": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/addon/img/disney.png",
+   "posterShape": "landscape",
+   "background": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/addon/img/disney-fond.png",
+   "description": "Séries disponibles sur Disney+ en France."
+  },
+  {
+   "id": "tuile_series_prime",
+   "type": "movie",
+   "name": "Prime Video",
+   "poster": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/addon/img/prime.png",
+   "posterShape": "landscape",
+   "background": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/addon/img/prime-fond.png",
+   "description": "Séries disponibles sur Prime Video en France."
+  },
+  {
+   "id": "tuile_series_appletv",
+   "type": "movie",
+   "name": "Apple TV+",
+   "poster": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/addon/img/appletv.png",
+   "posterShape": "landscape",
+   "background": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/addon/img/appletv-fond.png",
+   "description": "Séries disponibles sur Apple TV+ en France."
+  },
+  {
+   "id": "tuile_series_hbomax",
+   "type": "movie",
+   "name": "HBO Max",
+   "poster": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/addon/img/hbomax.png",
+   "posterShape": "landscape",
+   "background": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/addon/img/hbomax-fond.png",
+   "description": "Séries disponibles sur HBO Max en France."
+  },
+  {
+   "id": "tuile_series_canal",
+   "type": "movie",
+   "name": "Canal+",
+   "poster": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/addon/img/canal.png",
+   "posterShape": "landscape",
+   "background": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/addon/img/canal-fond.png",
+   "description": "Séries disponibles sur Canal+ en France."
+  },
+  {
+   "id": "tuile_series_autres",
+   "type": "movie",
+   "name": "Autres",
+   "poster": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/addon/img/autres.png",
+   "posterShape": "landscape",
+   "background": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/addon/img/autres-fond.png",
+   "description": "Séries populaires, toutes plateformes confondues."
+  }
+ ]
+}
