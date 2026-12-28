@@ -18,18 +18,3 @@ P.append(("autres","Autres",None,"#0f7a55","#03251a"))
 os.makedirs('addon',exist_ok=True); os.chdir('addon')
 for id,n,c,a,b in P:
     img(f'img/{id}.png',n,a,b,640,360,84); img(f'img/{id}-fond.png','',a,b,1280,720,10)
-for t,k,l in (('movie','films','Films'),('series','series','Séries')):
-    metas=[]
-    for id,n,c,a,b in P:
-        tid=f'tuile_{k}_{id}'
-        # Type "movie" partout : la page s'ouvre alors directement sur le lien du catalogue.
-        m=dict(id=tid,type='movie',name=n,poster=f'{BASE}/img/{id}.png',posterShape='landscape',background=f'{BASE}/img/{id}-fond.png',
-          description=f'{l} disponibles sur {n} en France.' if c else f'{l} populaires, toutes plateformes confondues.')
-        metas.append(m)
-        url=f'stremio:///discover/{quote(CAT if c else CINE,safe="")}/{t}/{c or "top"}'
-        w(f'meta/movie/{tid}.json',{'meta':{**m,'links':[dict(name=f'Voir les {l.lower()}',category='Ouvrir',url=url)]}})
-        w(f'stream/movie/{tid}.json',{'streams':[dict(name=n,description=f'Voir les {l.lower()}',externalUrl=url)]})
-    w(f'catalog/{t}/plateformes-{k}.json',{'metas':metas})
-w('manifest.json',dict(id='perso.tuiles.plateformes',version='1.1.0',name='Tuiles plateformes',description='Films et séries, une tuile par plateforme.',
- resources=['catalog',dict(name='meta',types=['movie'],idPrefixes=['tuile_']),dict(name='stream',types=['movie'],idPrefixes=['tuile_'])],types=['movie','series'],idPrefixes=['tuile_'],
- catalogs=[dict(type='movie',id='plateformes-films',name='Plateformes'),dict(type='series',id='plateformes-series',name='Plateformes')]))
