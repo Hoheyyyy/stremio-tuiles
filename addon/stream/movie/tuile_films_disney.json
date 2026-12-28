@@ -1,9 +1,592 @@
 {
  "streams": [
   {
-   "name": "Disney+",
-   "description": "Voir les films",
-   "externalUrl": "stremio:///discover/https%3A%2F%2F7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club%2FbmZ4LGRucCxhbXAsaGJtLGF0cCxjcGQ6OkZSOjE3OTg0OTI4MjAyNjc6MDowOg%253D%253D%2Fmanifest.json/movie/dnp"
+   "name": "The Muppet Christmas Carol",
+   "description": "The Muppet Christmas Carol · 1992 · IMDb 7.8",
+   "thumbnail": "https://images.metahub.space/background/small/tt0104940/img",
+   "externalUrl": "stremio:///detail/movie/tt0104940"
+  },
+  {
+   "name": "Die Hard",
+   "description": "Die Hard · 1988 · IMDb 8.2",
+   "thumbnail": "https://images.metahub.space/background/small/tt0095016/img",
+   "externalUrl": "stremio:///detail/movie/tt0095016"
+  },
+  {
+   "name": "Home Alone",
+   "description": "Home Alone · 1990 · IMDb 7.8",
+   "thumbnail": "https://images.metahub.space/background/small/tt0099785/img",
+   "externalUrl": "stremio:///detail/movie/tt0099785"
+  },
+  {
+   "name": "Home Alone 2: Lost in New York",
+   "description": "Home Alone 2: Lost in New York · 1992 · IMDb 6.9",
+   "thumbnail": "https://images.metahub.space/background/small/tt0104431/img",
+   "externalUrl": "stremio:///detail/movie/tt0104431"
+  },
+  {
+   "name": "Die Hard 2",
+   "description": "Die Hard 2 · 1990 · IMDb 7.2",
+   "thumbnail": "https://images.metahub.space/background/small/tt0099423/img",
+   "externalUrl": "stremio:///detail/movie/tt0099423"
+  },
+  {
+   "name": "How the Grinch Stole Christmas",
+   "description": "How the Grinch Stole Christmas · 2000 · IMDb 6.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt0170016/img",
+   "externalUrl": "stremio:///detail/movie/tt0170016"
+  },
+  {
+   "name": "Miracle on 34th Street",
+   "description": "Miracle on 34th Street · 1994 · IMDb 6.7",
+   "thumbnail": "https://images.metahub.space/background/small/tt0110527/img",
+   "externalUrl": "stremio:///detail/movie/tt0110527"
+  },
+  {
+   "name": "The Greatest Showman",
+   "description": "The Greatest Showman · 2017 · IMDb 7.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt1485796/img",
+   "externalUrl": "stremio:///detail/movie/tt1485796"
+  },
+  {
+   "name": "The Grinch",
+   "description": "The Grinch · 2018 · IMDb 6.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt2709692/img",
+   "externalUrl": "stremio:///detail/movie/tt2709692"
+  },
+  {
+   "name": "Die Hard 3: Villains with a Vengeance",
+   "description": "Die Hard 3: Villains with a Vengeance · 1995 · IMDb 7.7",
+   "thumbnail": "https://images.metahub.space/background/small/tt5247302/img",
+   "externalUrl": "stremio:///detail/movie/tt5247302"
+  },
+  {
+   "name": "Jingle All the Way",
+   "description": "Jingle All the Way · 1996 · IMDb 5.8",
+   "thumbnail": "https://images.metahub.space/background/small/tt0116705/img",
+   "externalUrl": "stremio:///detail/movie/tt0116705"
+  },
+  {
+   "name": "The Sound of Music",
+   "description": "The Sound of Music · 1965 · IMDb 8.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt0059742/img",
+   "externalUrl": "stremio:///detail/movie/tt0059742"
+  },
+  {
+   "name": "The Santa Clause",
+   "description": "The Santa Clause · 1994 · IMDb 6.6",
+   "thumbnail": "https://images.metahub.space/background/small/tt0111070/img",
+   "externalUrl": "stremio:///detail/movie/tt0111070"
+  },
+  {
+   "name": "The Family Stone",
+   "description": "The Family Stone · 2005 · IMDb 6.3",
+   "thumbnail": "https://images.metahub.space/background/small/tt0356680/img",
+   "externalUrl": "stremio:///detail/movie/tt0356680"
+  },
+  {
+   "name": "Nativity!",
+   "description": "Nativity! · 2009 · IMDb 6.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt1242447/img",
+   "externalUrl": "stremio:///detail/movie/tt1242447"
+  },
+  {
+   "name": "Toy Story 5",
+   "description": "Toy Story 5 · 2026 · IMDb 7.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt29355505/img",
+   "externalUrl": "stremio:///detail/movie/tt29355505"
+  },
+  {
+   "name": "Miracle on 34th Street",
+   "description": "Miracle on 34th Street · 1947 · IMDb 7.9",
+   "thumbnail": "https://images.metahub.space/background/small/tt0039628/img",
+   "externalUrl": "stremio:///detail/movie/tt0039628"
+  },
+  {
+   "name": "Ballerina",
+   "description": "Ballerina · 2025 · IMDb 6.8",
+   "thumbnail": "https://images.metahub.space/background/small/tt7181546/img",
+   "externalUrl": "stremio:///detail/movie/tt7181546"
+  },
+  {
+   "name": "Click & Collect",
+   "description": "Click & Collect · 2018 · IMDb 6.8",
+   "thumbnail": "https://images.metahub.space/background/small/tt9217716/img",
+   "externalUrl": "stremio:///detail/movie/tt9217716"
+  },
+  {
+   "name": "Send Help",
+   "description": "Send Help · 2026 · IMDb 6.7",
+   "thumbnail": "https://images.metahub.space/background/small/tt8036976/img",
+   "externalUrl": "stremio:///detail/movie/tt8036976"
+  },
+  {
+   "name": "Meet the Parents",
+   "description": "Meet the Parents · 2000 · IMDb 7.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt0212338/img",
+   "externalUrl": "stremio:///detail/movie/tt0212338"
+  },
+  {
+   "name": "The Nightmare Before Christmas",
+   "description": "The Nightmare Before Christmas · 1993 · IMDb 7.9",
+   "thumbnail": "https://images.metahub.space/background/small/tt0107688/img",
+   "externalUrl": "stremio:///detail/movie/tt0107688"
+  },
+  {
+   "name": "While You Were Sleeping",
+   "description": "While You Were Sleeping · 1995 · IMDb 6.8",
+   "thumbnail": "https://images.metahub.space/background/small/tt0114924/img",
+   "externalUrl": "stremio:///detail/movie/tt0114924"
+  },
+  {
+   "name": "The Devil Wears Prada 2",
+   "description": "The Devil Wears Prada 2 · 2026 · IMDb 6.3",
+   "thumbnail": "https://images.metahub.space/background/small/tt33612209/img",
+   "externalUrl": "stremio:///detail/movie/tt33612209"
+  },
+  {
+   "name": "Nativity 2: Danger in the Manger!",
+   "description": "Nativity 2: Danger in the Manger! · 2012 · IMDb 5.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt2089750/img",
+   "externalUrl": "stremio:///detail/movie/tt2089750"
+  },
+  {
+   "name": "The Dog Stars",
+   "description": "The Dog Stars · 2026 · IMDb 6.2",
+   "thumbnail": "https://images.metahub.space/background/small/tt21285562/img",
+   "externalUrl": "stremio:///detail/movie/tt21285562"
+  },
+  {
+   "name": "Annihilation",
+   "description": "Annihilation · 2018 · IMDb 6.8",
+   "thumbnail": "https://images.metahub.space/background/small/tt2798920/img",
+   "externalUrl": "stremio:///detail/movie/tt2798920"
+  },
+  {
+   "name": "A Christmas Carol",
+   "description": "A Christmas Carol · 2009 · IMDb 6.8",
+   "thumbnail": "https://images.metahub.space/background/small/tt1067106/img",
+   "externalUrl": "stremio:///detail/movie/tt1067106"
+  },
+  {
+   "name": "Cardboard Wars",
+   "description": "Cardboard Wars · 2026 · IMDb 8.9",
+   "thumbnail": "https://images.metahub.space/background/small/tt42221705/img",
+   "externalUrl": "stremio:///detail/movie/tt42221705"
+  },
+  {
+   "name": "Tropic Thunder",
+   "description": "Tropic Thunder · 2008 · IMDb 7.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt0942385/img",
+   "externalUrl": "stremio:///detail/movie/tt0942385"
+  },
+  {
+   "name": "9 to 5",
+   "description": "9 to 5 · 1980 · IMDb 7.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt0080319/img",
+   "externalUrl": "stremio:///detail/movie/tt0080319"
+  },
+  {
+   "name": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+   "description": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe · 2005 · IMDb 6.9",
+   "thumbnail": "https://images.metahub.space/background/small/tt0363771/img",
+   "externalUrl": "stremio:///detail/movie/tt0363771"
+  },
+  {
+   "name": "Star Wars: Episode IV - A New Hope",
+   "description": "Star Wars: Episode IV - A New Hope · 1977 · IMDb 8.6",
+   "thumbnail": "https://images.metahub.space/background/small/tt0076759/img",
+   "externalUrl": "stremio:///detail/movie/tt0076759"
+  },
+  {
+   "name": "A Haunting in Venice",
+   "description": "A Haunting in Venice · 2023 · IMDb 6.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt22687790/img",
+   "externalUrl": "stremio:///detail/movie/tt22687790"
+  },
+  {
+   "name": "Spider-Man: Into the Spider-Verse",
+   "description": "Spider-Man: Into the Spider-Verse · 2018 · IMDb 8.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt4633694/img",
+   "externalUrl": "stremio:///detail/movie/tt4633694"
+  },
+  {
+   "name": "Speed",
+   "description": "Speed · 1994 · IMDb 7.3",
+   "thumbnail": "https://images.metahub.space/background/small/tt0111257/img",
+   "externalUrl": "stremio:///detail/movie/tt0111257"
+  },
+  {
+   "name": "Mulan",
+   "description": "Mulan · 2020 · IMDb 5.8",
+   "thumbnail": "https://images.metahub.space/background/small/tt4566758/img",
+   "externalUrl": "stremio:///detail/movie/tt4566758"
+  },
+  {
+   "name": "Tornado",
+   "description": "Tornado · 2025 · IMDb 5.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt27721490/img",
+   "externalUrl": "stremio:///detail/movie/tt27721490"
+  },
+  {
+   "name": "The Menu",
+   "description": "The Menu · 2022 · IMDb 7.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt9764362/img",
+   "externalUrl": "stremio:///detail/movie/tt9764362"
+  },
+  {
+   "name": "The Roses",
+   "description": "The Roses · 2025 · IMDb 6.6",
+   "thumbnail": "https://images.metahub.space/background/small/tt31973693/img",
+   "externalUrl": "stremio:///detail/movie/tt31973693"
+  },
+  {
+   "name": "Independence Day",
+   "description": "Independence Day · 1996 · IMDb 7.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt0116629/img",
+   "externalUrl": "stremio:///detail/movie/tt0116629"
+  },
+  {
+   "name": "The Banshees of Inisherin",
+   "description": "The Banshees of Inisherin · 2022 · IMDb 7.6",
+   "thumbnail": "https://images.metahub.space/background/small/tt11813216/img",
+   "externalUrl": "stremio:///detail/movie/tt11813216"
+  },
+  {
+   "name": "Rental Family",
+   "description": "Rental Family · 2025 · IMDb 7.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt14142060/img",
+   "externalUrl": "stremio:///detail/movie/tt14142060"
+  },
+  {
+   "name": "Mrs. Doubtfire",
+   "description": "Mrs. Doubtfire · 1993 · IMDb 7.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt0107614/img",
+   "externalUrl": "stremio:///detail/movie/tt0107614"
+  },
+  {
+   "name": "The Swan: Behind the Mirror",
+   "description": "The Swan: Behind the Mirror · 2026 · IMDb 6.3",
+   "thumbnail": "https://images.metahub.space/background/small/tt46060457/img",
+   "externalUrl": "stremio:///detail/movie/tt46060457"
+  },
+  {
+   "name": "The Devil Wears Prada",
+   "description": "The Devil Wears Prada · 2006 · IMDb 7.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt0458352/img",
+   "externalUrl": "stremio:///detail/movie/tt0458352"
+  },
+  {
+   "name": "Kingdom of the Planet of the Apes",
+   "description": "Kingdom of the Planet of the Apes · 2024 · IMDb 6.8",
+   "thumbnail": "https://images.metahub.space/background/small/tt11389872/img",
+   "externalUrl": "stremio:///detail/movie/tt11389872"
+  },
+  {
+   "name": "Minority Report",
+   "description": "Minority Report · 2002 · IMDb 7.6",
+   "thumbnail": "https://images.metahub.space/background/small/tt0181689/img",
+   "externalUrl": "stremio:///detail/movie/tt0181689"
+  },
+  {
+   "name": "The Secret Life of Walter Mitty",
+   "description": "The Secret Life of Walter Mitty · 2013 · IMDb 7.3",
+   "thumbnail": "https://images.metahub.space/background/small/tt0359950/img",
+   "externalUrl": "stremio:///detail/movie/tt0359950"
+  },
+  {
+   "name": "Little Fockers",
+   "description": "Little Fockers · 2010 · IMDb 5.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt0970866/img",
+   "externalUrl": "stremio:///detail/movie/tt0970866"
+  },
+  {
+   "name": "My Generation",
+   "description": "My Generation · 2018 · IMDb 7.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt6264954/img",
+   "externalUrl": "stremio:///detail/movie/tt6264954"
+  },
+  {
+   "name": "Nativity 3: Dude, Where's My Donkey?!",
+   "description": "Nativity 3: Dude, Where's My Donkey?! · 2014 · IMDb 3.6",
+   "thumbnail": "https://images.metahub.space/background/small/tt3558642/img",
+   "externalUrl": "stremio:///detail/movie/tt3558642"
+  },
+  {
+   "name": "Naples to New York",
+   "description": "Naples to New York · 2024 · IMDb 6.9",
+   "thumbnail": "https://images.metahub.space/background/small/tt22490428/img",
+   "externalUrl": "stremio:///detail/movie/tt22490428"
+  },
+  {
+   "name": "The Martian",
+   "description": "The Martian · 2015 · IMDb 8.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt3659388/img",
+   "externalUrl": "stremio:///detail/movie/tt3659388"
+  },
+  {
+   "name": "Meet the Fockers",
+   "description": "Meet the Fockers · 2004 · IMDb 6.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt0290002/img",
+   "externalUrl": "stremio:///detail/movie/tt0290002"
+  },
+  {
+   "name": "Cheaper by the Dozen",
+   "description": "Cheaper by the Dozen · 2003 · IMDb 6.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt0349205/img",
+   "externalUrl": "stremio:///detail/movie/tt0349205"
+  },
+  {
+   "name": "Avatar: Fire and Ash",
+   "description": "Avatar: Fire and Ash · 2025 · IMDb 7.2",
+   "thumbnail": "https://images.metahub.space/background/small/tt1757678/img",
+   "externalUrl": "stremio:///detail/movie/tt1757678"
+  },
+  {
+   "name": "Tolkien",
+   "description": "Tolkien · 2019 · IMDb 6.8",
+   "thumbnail": "https://images.metahub.space/background/small/tt3361792/img",
+   "externalUrl": "stremio:///detail/movie/tt3361792"
+  },
+  {
+   "name": "Thunderbolts*",
+   "description": "Thunderbolts* · 2025 · IMDb 7.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt20969586/img",
+   "externalUrl": "stremio:///detail/movie/tt20969586"
+  },
+  {
+   "name": "Three Billboards Outside Ebbing, Missouri",
+   "description": "Three Billboards Outside Ebbing, Missouri · 2017 · IMDb 8.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt5027774/img",
+   "externalUrl": "stremio:///detail/movie/tt5027774"
+  },
+  {
+   "name": "Deadpool",
+   "description": "Deadpool · 2016 · IMDb 8.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt1431045/img",
+   "externalUrl": "stremio:///detail/movie/tt1431045"
+  },
+  {
+   "name": "The Grand Budapest Hotel",
+   "description": "The Grand Budapest Hotel · 2014 · IMDb 8.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt2278388/img",
+   "externalUrl": "stremio:///detail/movie/tt2278388"
+  },
+  {
+   "name": "The Rocky Horror Picture Show",
+   "description": "The Rocky Horror Picture Show · 1975 · IMDb 7.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt0073629/img",
+   "externalUrl": "stremio:///detail/movie/tt0073629"
+  },
+  {
+   "name": "Last Orders",
+   "description": "Last Orders · 2001 · IMDb 6.9",
+   "thumbnail": "https://images.metahub.space/background/small/tt0253200/img",
+   "externalUrl": "stremio:///detail/movie/tt0253200"
+  },
+  {
+   "name": "Spider-Man: No Way Home",
+   "description": "Spider-Man: No Way Home · 2021 · IMDb 8.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt10872600/img",
+   "externalUrl": "stremio:///detail/movie/tt10872600"
+  },
+  {
+   "name": "Idiocracy",
+   "description": "Idiocracy · 2007 · IMDb 6.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt0387808/img",
+   "externalUrl": "stremio:///detail/movie/tt0387808"
+  },
+  {
+   "name": "Kingsman: The Secret Service",
+   "description": "Kingsman: The Secret Service · 2015 · IMDb 7.7",
+   "thumbnail": "https://images.metahub.space/background/small/tt2802144/img",
+   "externalUrl": "stremio:///detail/movie/tt2802144"
+  },
+  {
+   "name": "Marvel's Doctor Doom vs. The Avengers: Most Powerful Villain Yet!",
+   "description": "Marvel's Doctor Doom vs. The Avengers: Most Powerful Villain Yet! · 2026 · IMDb 4.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt53055982/img",
+   "externalUrl": "stremio:///detail/movie/tt53055982"
+  },
+  {
+   "name": "Deadpool & Wolverine",
+   "description": "Deadpool & Wolverine · 2024 · IMDb 7.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt6263850/img",
+   "externalUrl": "stremio:///detail/movie/tt6263850"
+  },
+  {
+   "name": "Titanic",
+   "description": "Titanic · 1997 · IMDb 8.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt0120338/img",
+   "externalUrl": "stremio:///detail/movie/tt0120338"
+  },
+  {
+   "name": "Human Traffic",
+   "description": "Human Traffic · 2000 · IMDb 7.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt0188674/img",
+   "externalUrl": "stremio:///detail/movie/tt0188674"
+  },
+  {
+   "name": "Muppet Treasure Island",
+   "description": "Muppet Treasure Island · 1996 · IMDb 7.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt0117110/img",
+   "externalUrl": "stremio:///detail/movie/tt0117110"
+  },
+  {
+   "name": "The Shape of Water",
+   "description": "The Shape of Water · 2017 · IMDb 7.3",
+   "thumbnail": "https://images.metahub.space/background/small/tt5580390/img",
+   "externalUrl": "stremio:///detail/movie/tt5580390"
+  },
+  {
+   "name": "Alien",
+   "description": "Alien · 1979 · IMDb 8.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt0078748/img",
+   "externalUrl": "stremio:///detail/movie/tt0078748"
+  },
+  {
+   "name": "Home Alone 3",
+   "description": "Home Alone 3 · 1997 · IMDb 4.6",
+   "thumbnail": "https://images.metahub.space/background/small/tt0119303/img",
+   "externalUrl": "stremio:///detail/movie/tt0119303"
+  },
+  {
+   "name": "Walk the Line",
+   "description": "Walk the Line · 2005 · IMDb 7.8",
+   "thumbnail": "https://images.metahub.space/background/small/tt0358273/img",
+   "externalUrl": "stremio:///detail/movie/tt0358273"
+  },
+  {
+   "name": "Travis Barker: Louder Than Fear",
+   "description": "Travis Barker: Louder Than Fear · 2026",
+   "thumbnail": "https://images.metahub.space/background/small/tt42009731/img",
+   "externalUrl": "stremio:///detail/movie/tt42009731"
+  },
+  {
+   "name": "Soulm8te",
+   "description": "Soulm8te · 2026",
+   "thumbnail": "https://images.metahub.space/background/small/tt32654916/img",
+   "externalUrl": "stremio:///detail/movie/tt32654916"
+  },
+  {
+   "name": "Ready or Not 2: Here I Come",
+   "description": "Ready or Not 2: Here I Come · 2026 · IMDb 6.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt33978029/img",
+   "externalUrl": "stremio:///detail/movie/tt33978029"
+  },
+  {
+   "name": "Ready or Not",
+   "description": "Ready or Not · 2019 · IMDb 6.9",
+   "thumbnail": "https://images.metahub.space/background/small/tt7798634/img",
+   "externalUrl": "stremio:///detail/movie/tt7798634"
+  },
+  {
+   "name": "Super Troopers",
+   "description": "Super Troopers · 2002 · IMDb 7.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt0247745/img",
+   "externalUrl": "stremio:///detail/movie/tt0247745"
+  },
+  {
+   "name": "Hoppers",
+   "description": "Hoppers · 2026 · IMDb 7.2",
+   "thumbnail": "https://images.metahub.space/background/small/tt26443616/img",
+   "externalUrl": "stremio:///detail/movie/tt26443616"
+  },
+  {
+   "name": "The Drop",
+   "description": "The Drop · 2014 · IMDb 7.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt1600196/img",
+   "externalUrl": "stremio:///detail/movie/tt1600196"
+  },
+  {
+   "name": "Star Wars: The Mandalorian and Grogu",
+   "description": "Star Wars: The Mandalorian and Grogu · 2026 · IMDb 6.7",
+   "thumbnail": "https://images.metahub.space/background/small/tt30825738/img",
+   "externalUrl": "stremio:///detail/movie/tt30825738"
+  },
+  {
+   "name": "The 12 Dates of Christmas",
+   "description": "The 12 Dates of Christmas · 2026",
+   "thumbnail": "https://images.metahub.space/background/small/tt39219651/img",
+   "externalUrl": "stremio:///detail/movie/tt39219651"
+  },
+  {
+   "name": "Men of Honor",
+   "description": "Men of Honor · 2000 · IMDb 7.2",
+   "thumbnail": "https://images.metahub.space/background/small/tt0203019/img",
+   "externalUrl": "stremio:///detail/movie/tt0203019"
+  },
+  {
+   "name": "Spider-Man: Far from Home",
+   "description": "Spider-Man: Far from Home · 2019 · IMDb 7.3",
+   "thumbnail": "https://images.metahub.space/background/small/tt6320628/img",
+   "externalUrl": "stremio:///detail/movie/tt6320628"
+  },
+  {
+   "name": "Your Name.",
+   "description": "Your Name. · 2017 · IMDb 8.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt5311514/img",
+   "externalUrl": "stremio:///detail/movie/tt5311514"
+  },
+  {
+   "name": "Transformers: The Last Knight",
+   "description": "Transformers: The Last Knight · 2017 · IMDb 5.2",
+   "thumbnail": "https://images.metahub.space/background/small/tt3371366/img",
+   "externalUrl": "stremio:///detail/movie/tt3371366"
+  },
+  {
+   "name": "Ghost in the Shell",
+   "description": "Ghost in the Shell · 2017 · IMDb 6.3",
+   "thumbnail": "https://images.metahub.space/background/small/tt1219827/img",
+   "externalUrl": "stremio:///detail/movie/tt1219827"
+  },
+  {
+   "name": "Aliens",
+   "description": "Aliens · 1986 · IMDb 8.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt0090605/img",
+   "externalUrl": "stremio:///detail/movie/tt0090605"
+  },
+  {
+   "name": "Ice Princess",
+   "description": "Ice Princess · 2005 · IMDb 6.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt0396652/img",
+   "externalUrl": "stremio:///detail/movie/tt0396652"
+  },
+  {
+   "name": "The Hills Have Eyes",
+   "description": "The Hills Have Eyes · 2006 · IMDb 6.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt0454841/img",
+   "externalUrl": "stremio:///detail/movie/tt0454841"
+  },
+  {
+   "name": "Edward Scissorhands",
+   "description": "Edward Scissorhands · 1990 · IMDb 7.8",
+   "thumbnail": "https://images.metahub.space/background/small/tt0099487/img",
+   "externalUrl": "stremio:///detail/movie/tt0099487"
+  },
+  {
+   "name": "The Best Exotic Marigold Hotel",
+   "description": "The Best Exotic Marigold Hotel · 2012 · IMDb 7.2",
+   "thumbnail": "https://images.metahub.space/background/small/tt1412386/img",
+   "externalUrl": "stremio:///detail/movie/tt1412386"
+  },
+  {
+   "name": "Shang-Chi and the Legend of the Ten Rings",
+   "description": "Shang-Chi and the Legend of the Ten Rings · 2021 · IMDb 7.3",
+   "thumbnail": "https://images.metahub.space/background/small/tt9376612/img",
+   "externalUrl": "stremio:///detail/movie/tt9376612"
+  },
+  {
+   "name": "Is This Thing On?",
+   "description": "Is This Thing On? · 2025 · IMDb 6.7",
+   "thumbnail": "https://images.metahub.space/background/small/tt28083456/img",
+   "externalUrl": "stremio:///detail/movie/tt28083456"
+  },
+  {
+   "name": "Tell It to the Bees",
+   "description": "Tell It to the Bees · 2019 · IMDb 6.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt7241926/img",
+   "externalUrl": "stremio:///detail/movie/tt7241926"
   }
  ]
 }

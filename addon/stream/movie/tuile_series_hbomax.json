@@ -1,9 +1,604 @@
 {
  "streams": [
   {
-   "name": "HBO Max",
-   "description": "Voir les séries",
-   "externalUrl": "stremio:///discover/https%3A%2F%2F7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club%2FbmZ4LGRucCxhbXAsaGJtLGF0cCxjcGQ6OkZSOjE3OTg0OTI4MjAyNjc6MDowOg%253D%253D%2Fmanifest.json/series/hbm"
+   "name": "Rogue Heroes",
+   "description": "Rogue Heroes · 2022– · IMDb 8.2",
+   "thumbnail": "https://images.metahub.space/background/small/tt10405370/img",
+   "externalUrl": "stremio:///detail/series/tt10405370"
+  },
+  {
+   "name": "Industry",
+   "description": "Industry · 2020–2026 · IMDb 7.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt7671070/img",
+   "externalUrl": "stremio:///detail/series/tt7671070"
+  },
+  {
+   "name": "The Tower",
+   "description": "The Tower · 2021–2024 · IMDb 7.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt14364876/img",
+   "externalUrl": "stremio:///detail/series/tt14364876"
+  },
+  {
+   "name": "Succession",
+   "description": "Succession · 2018–2023 · IMDb 8.8",
+   "thumbnail": "https://images.metahub.space/background/small/tt7660850/img",
+   "externalUrl": "stremio:///detail/series/tt7660850"
+  },
+  {
+   "name": "The Sopranos",
+   "description": "The Sopranos · 1999–2007 · IMDb 9.2",
+   "thumbnail": "https://images.metahub.space/background/small/tt0141842/img",
+   "externalUrl": "stremio:///detail/series/tt0141842"
+  },
+  {
+   "name": "The Rehearsal",
+   "description": "The Rehearsal · 2022– · IMDb 8.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt10802170/img",
+   "externalUrl": "stremio:///detail/series/tt10802170"
+  },
+  {
+   "name": "The Gilded Age",
+   "description": "The Gilded Age · 2022– · IMDb 8.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt4406178/img",
+   "externalUrl": "stremio:///detail/series/tt4406178"
+  },
+  {
+   "name": "Dream Raider",
+   "description": "Dream Raider · 2020–2020 · IMDb 5.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt9569556/img",
+   "externalUrl": "stremio:///detail/series/tt9569556"
+  },
+  {
+   "name": "Band of Brothers",
+   "description": "Band of Brothers · 2001 · IMDb 9.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt0185906/img",
+   "externalUrl": "stremio:///detail/series/tt0185906"
+  },
+  {
+   "name": "The Wire",
+   "description": "The Wire · 2002–2008 · IMDb 9.3",
+   "thumbnail": "https://images.metahub.space/background/small/tt0306414/img",
+   "externalUrl": "stremio:///detail/series/tt0306414"
+  },
+  {
+   "name": "Generation Kill",
+   "description": "Generation Kill · 2008 · IMDb 8.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt0995832/img",
+   "externalUrl": "stremio:///detail/series/tt0995832"
+  },
+  {
+   "name": "Supernatural",
+   "description": "Supernatural · 2005–2020 · IMDb 8.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt0460681/img",
+   "externalUrl": "stremio:///detail/series/tt0460681"
+  },
+  {
+   "name": "Game of Thrones",
+   "description": "Game of Thrones · 2011–2019 · IMDb 9.2",
+   "thumbnail": "https://images.metahub.space/background/small/tt0944947/img",
+   "externalUrl": "stremio:///detail/series/tt0944947"
+  },
+  {
+   "name": "Friends",
+   "description": "Friends · 1994–2004 · IMDb 8.8",
+   "thumbnail": "https://images.metahub.space/background/small/tt0108778/img",
+   "externalUrl": "stremio:///detail/series/tt0108778"
+  },
+  {
+   "name": "His Dark Materials",
+   "description": "His Dark Materials · 2019–2022 · IMDb 7.7",
+   "thumbnail": "https://images.metahub.space/background/small/tt5607976/img",
+   "externalUrl": "stremio:///detail/series/tt5607976"
+  },
+  {
+   "name": "The Big Bang Theory",
+   "description": "The Big Bang Theory · 2007–2019 · IMDb 8.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt0898266/img",
+   "externalUrl": "stremio:///detail/series/tt0898266"
+  },
+  {
+   "name": "Young Sheldon",
+   "description": "Young Sheldon · 2017–2024 · IMDb 7.8",
+   "thumbnail": "https://images.metahub.space/background/small/tt6226232/img",
+   "externalUrl": "stremio:///detail/series/tt6226232"
+  },
+  {
+   "name": "True Detective",
+   "description": "True Detective · 2014– · IMDb 8.8",
+   "thumbnail": "https://images.metahub.space/background/small/tt2356777/img",
+   "externalUrl": "stremio:///detail/series/tt2356777"
+  },
+  {
+   "name": "Tokyo Vice",
+   "description": "Tokyo Vice · 2022–2024 · IMDb 8.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt2887954/img",
+   "externalUrl": "stremio:///detail/series/tt2887954"
+  },
+  {
+   "name": "The White Lotus",
+   "description": "The White Lotus · 2021– · IMDb 8.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt13406094/img",
+   "externalUrl": "stremio:///detail/series/tt13406094"
+  },
+  {
+   "name": "Downton Abbey",
+   "description": "Downton Abbey · 2010–2015 · IMDb 8.7",
+   "thumbnail": "https://images.metahub.space/background/small/tt1606375/img",
+   "externalUrl": "stremio:///detail/series/tt1606375"
+  },
+  {
+   "name": "Hung",
+   "description": "Hung · 2009–2011 · IMDb 7.2",
+   "thumbnail": "https://images.metahub.space/background/small/tt1229413/img",
+   "externalUrl": "stremio:///detail/series/tt1229413"
+  },
+  {
+   "name": "The Mentalist",
+   "description": "The Mentalist · 2008–2015 · IMDb 8.2",
+   "thumbnail": "https://images.metahub.space/background/small/tt1196946/img",
+   "externalUrl": "stremio:///detail/series/tt1196946"
+  },
+  {
+   "name": "Vice Principals",
+   "description": "Vice Principals · 2016–2017 · IMDb 8.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt3766376/img",
+   "externalUrl": "stremio:///detail/series/tt3766376"
+  },
+  {
+   "name": "Flight of the Conchords",
+   "description": "Flight of the Conchords · 2007–2009 · IMDb 8.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt0863046/img",
+   "externalUrl": "stremio:///detail/series/tt0863046"
+  },
+  {
+   "name": "Arrow",
+   "description": "Arrow · 2012–2020 · IMDb 7.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt2193021/img",
+   "externalUrl": "stremio:///detail/series/tt2193021"
+  },
+  {
+   "name": "The Deuce",
+   "description": "The Deuce · 2017–2019 · IMDb 8.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt4998350/img",
+   "externalUrl": "stremio:///detail/series/tt4998350"
+  },
+  {
+   "name": "The Vampire Diaries",
+   "description": "The Vampire Diaries · 2009–2017 · IMDb 7.7",
+   "thumbnail": "https://images.metahub.space/background/small/tt1405406/img",
+   "externalUrl": "stremio:///detail/series/tt1405406"
+  },
+  {
+   "name": "Person of Interest",
+   "description": "Person of Interest · 2011–2016 · IMDb 8.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt1839578/img",
+   "externalUrl": "stremio:///detail/series/tt1839578"
+  },
+  {
+   "name": "Des",
+   "description": "Des · 2020 · IMDb 7.6",
+   "thumbnail": "https://images.metahub.space/background/small/tt11656892/img",
+   "externalUrl": "stremio:///detail/series/tt11656892"
+  },
+  {
+   "name": "Mrs. Davis",
+   "description": "Mrs. Davis · 2023 · IMDb 7.3",
+   "thumbnail": "https://images.metahub.space/background/small/tt14759574/img",
+   "externalUrl": "stremio:///detail/series/tt14759574"
+  },
+  {
+   "name": "Shameless",
+   "description": "Shameless · 2011–2021 · IMDb 8.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt1586680/img",
+   "externalUrl": "stremio:///detail/series/tt1586680"
+  },
+  {
+   "name": "Angels in America",
+   "description": "Angels in America · 2003 · IMDb 8.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt0318997/img",
+   "externalUrl": "stremio:///detail/series/tt0318997"
+  },
+  {
+   "name": "Stax: Soulsville USA",
+   "description": "Stax: Soulsville USA · 2024–2024 · IMDb 8.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt19891206/img",
+   "externalUrl": "stremio:///detail/series/tt19891206"
+  },
+  {
+   "name": "The Last of Us",
+   "description": "The Last of Us · 2023– · IMDb 8.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt3581920/img",
+   "externalUrl": "stremio:///detail/series/tt3581920"
+  },
+  {
+   "name": "Todos mienten",
+   "description": "Todos mienten · 2022–2024 · IMDb 5.6",
+   "thumbnail": "https://images.metahub.space/background/small/tt13195218/img",
+   "externalUrl": "stremio:///detail/series/tt13195218"
+  },
+  {
+   "name": "The Middle",
+   "description": "The Middle · 2009–2018 · IMDb 7.7",
+   "thumbnail": "https://images.metahub.space/background/small/tt1442464/img",
+   "externalUrl": "stremio:///detail/series/tt1442464"
+  },
+  {
+   "name": "Years and Years",
+   "description": "Years and Years · 2019 · IMDb 8.2",
+   "thumbnail": "https://images.metahub.space/background/small/tt8694364/img",
+   "externalUrl": "stremio:///detail/series/tt8694364"
+  },
+  {
+   "name": "It's a Sin",
+   "description": "It's a Sin · 2021 · IMDb 8.6",
+   "thumbnail": "https://images.metahub.space/background/small/tt9140342/img",
+   "externalUrl": "stremio:///detail/series/tt9140342"
+  },
+  {
+   "name": "The Leftovers",
+   "description": "The Leftovers · 2014–2017 · IMDb 8.3",
+   "thumbnail": "https://images.metahub.space/background/small/tt2699128/img",
+   "externalUrl": "stremio:///detail/series/tt2699128"
+  },
+  {
+   "name": "The Outsider",
+   "description": "The Outsider · 2020 · IMDb 7.6",
+   "thumbnail": "https://images.metahub.space/background/small/tt8550800/img",
+   "externalUrl": "stremio:///detail/series/tt8550800"
+  },
+  {
+   "name": "Barry",
+   "description": "Barry · 2018–2023 · IMDb 8.3",
+   "thumbnail": "https://images.metahub.space/background/small/tt5348176/img",
+   "externalUrl": "stremio:///detail/series/tt5348176"
+  },
+  {
+   "name": "Spy/Master",
+   "description": "Spy/Master · 2023 · IMDb 7.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt22325698/img",
+   "externalUrl": "stremio:///detail/series/tt22325698"
+  },
+  {
+   "name": "Motherland",
+   "description": "Motherland · 2016–2022 · IMDb 8.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt6006350/img",
+   "externalUrl": "stremio:///detail/series/tt6006350"
+  },
+  {
+   "name": "Girls",
+   "description": "Girls · 2012–2017 · IMDb 7.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt1723816/img",
+   "externalUrl": "stremio:///detail/series/tt1723816"
+  },
+  {
+   "name": "The Outlaws",
+   "description": "The Outlaws · 2021– · IMDb 7.7",
+   "thumbnail": "https://images.metahub.space/background/small/tt11646832/img",
+   "externalUrl": "stremio:///detail/series/tt11646832"
+  },
+  {
+   "name": "Carnivàle",
+   "description": "Carnivàle · 2003–2005 · IMDb 8.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt0319969/img",
+   "externalUrl": "stremio:///detail/series/tt0319969"
+  },
+  {
+   "name": "The Disappearance",
+   "description": "The Disappearance · 2018–2022 · IMDb 7.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt9399222/img",
+   "externalUrl": "stremio:///detail/series/tt9399222"
+  },
+  {
+   "name": "The Pacific",
+   "description": "The Pacific · 2010 · IMDb 8.3",
+   "thumbnail": "https://images.metahub.space/background/small/tt0374463/img",
+   "externalUrl": "stremio:///detail/series/tt0374463"
+  },
+  {
+   "name": "Saturday Night Live",
+   "description": "Saturday Night Live · 1975– · IMDb 8.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt0072562/img",
+   "externalUrl": "stremio:///detail/series/tt0072562"
+  },
+  {
+   "name": "The Newsroom",
+   "description": "The Newsroom · 2012–2014 · IMDb 8.6",
+   "thumbnail": "https://images.metahub.space/background/small/tt1870479/img",
+   "externalUrl": "stremio:///detail/series/tt1870479"
+  },
+  {
+   "name": "True Blood",
+   "description": "True Blood · 2008–2014 · IMDb 7.9",
+   "thumbnail": "https://images.metahub.space/background/small/tt0844441/img",
+   "externalUrl": "stremio:///detail/series/tt0844441"
+  },
+  {
+   "name": "Sex and the City",
+   "description": "Sex and the City · 1998–2004 · IMDb 7.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt0159206/img",
+   "externalUrl": "stremio:///detail/series/tt0159206"
+  },
+  {
+   "name": "Somebody Somewhere",
+   "description": "Somebody Somewhere · 2022–2024 · IMDb 8.3",
+   "thumbnail": "https://images.metahub.space/background/small/tt12759100/img",
+   "externalUrl": "stremio:///detail/series/tt12759100"
+  },
+  {
+   "name": "The Fall",
+   "description": "The Fall · 2013–2016 · IMDb 8.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt2294189/img",
+   "externalUrl": "stremio:///detail/series/tt2294189"
+  },
+  {
+   "name": "Rome",
+   "description": "Rome · 2005–2007 · IMDb 8.7",
+   "thumbnail": "https://images.metahub.space/background/small/tt0384766/img",
+   "externalUrl": "stremio:///detail/series/tt0384766"
+  },
+  {
+   "name": "House of Saddam",
+   "description": "House of Saddam · 2008 · IMDb 7.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt0936453/img",
+   "externalUrl": "stremio:///detail/series/tt0936453"
+  },
+  {
+   "name": "Peacemaker",
+   "description": "Peacemaker · 2022–2025 · IMDb 8.2",
+   "thumbnail": "https://images.metahub.space/background/small/tt13146488/img",
+   "externalUrl": "stremio:///detail/series/tt13146488"
+  },
+  {
+   "name": "García!",
+   "description": "García! · 2022 · IMDb 5.9",
+   "thumbnail": "https://images.metahub.space/background/small/tt14599306/img",
+   "externalUrl": "stremio:///detail/series/tt14599306"
+  },
+  {
+   "name": "Two and a Half Men",
+   "description": "Two and a Half Men · 2003–2015 · IMDb 7.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt0369179/img",
+   "externalUrl": "stremio:///detail/series/tt0369179"
+  },
+  {
+   "name": "Gossip Girl",
+   "description": "Gossip Girl · 2007–2012 · IMDb 7.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt0397442/img",
+   "externalUrl": "stremio:///detail/series/tt0397442"
+  },
+  {
+   "name": "The Originals",
+   "description": "The Originals · 2013–2018 · IMDb 8.2",
+   "thumbnail": "https://images.metahub.space/background/small/tt2632424/img",
+   "externalUrl": "stremio:///detail/series/tt2632424"
+  },
+  {
+   "name": "Over the Garden Wall",
+   "description": "Over the Garden Wall · 2014 · IMDb 8.7",
+   "thumbnail": "https://images.metahub.space/background/small/tt3718778/img",
+   "externalUrl": "stremio:///detail/series/tt3718778"
+  },
+  {
+   "name": "Peppa Pig",
+   "description": "Peppa Pig · 2004– · IMDb 6.2",
+   "thumbnail": "https://images.metahub.space/background/small/tt0426769/img",
+   "externalUrl": "stremio:///detail/series/tt0426769"
+  },
+  {
+   "name": "The Little Drummer Girl",
+   "description": "The Little Drummer Girl · 2018 · IMDb 7.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt7598448/img",
+   "externalUrl": "stremio:///detail/series/tt7598448"
+  },
+  {
+   "name": "The Night Of",
+   "description": "The Night Of · 2016 · IMDb 8.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt2401256/img",
+   "externalUrl": "stremio:///detail/series/tt2401256"
+  },
+  {
+   "name": "The Young Pope",
+   "description": "The Young Pope · 2016 · IMDb 8.3",
+   "thumbnail": "https://images.metahub.space/background/small/tt3655448/img",
+   "externalUrl": "stremio:///detail/series/tt3655448"
+  },
+  {
+   "name": "Olive Kitteridge",
+   "description": "Olive Kitteridge · 2014 · IMDb 8.2",
+   "thumbnail": "https://images.metahub.space/background/small/tt3012698/img",
+   "externalUrl": "stremio:///detail/series/tt3012698"
+  },
+  {
+   "name": "Legacies",
+   "description": "Legacies · 2018–2022 · IMDb 7.2",
+   "thumbnail": "https://images.metahub.space/background/small/tt8103070/img",
+   "externalUrl": "stremio:///detail/series/tt8103070"
+  },
+  {
+   "name": "I May Destroy You",
+   "description": "I May Destroy You · 2020 · IMDb 8.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt11204260/img",
+   "externalUrl": "stremio:///detail/series/tt11204260"
+  },
+  {
+   "name": "Rick and Morty",
+   "description": "Rick and Morty · 2013– · IMDb 9.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt2861424/img",
+   "externalUrl": "stremio:///detail/series/tt2861424"
+  },
+  {
+   "name": "The Righteous Gemstones",
+   "description": "The Righteous Gemstones · 2019–2025 · IMDb 8.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt8634332/img",
+   "externalUrl": "stremio:///detail/series/tt8634332"
+  },
+  {
+   "name": "This Is Going to Hurt",
+   "description": "This Is Going to Hurt · 2022 · IMDb 8.3",
+   "thumbnail": "https://images.metahub.space/background/small/tt8681148/img",
+   "externalUrl": "stremio:///detail/series/tt8681148"
+  },
+  {
+   "name": "The Undoing",
+   "description": "The Undoing · 2020 · IMDb 7.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt8134470/img",
+   "externalUrl": "stremio:///detail/series/tt8134470"
+  },
+  {
+   "name": "The Staircase",
+   "description": "The Staircase · 2022 · IMDb 7.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt11324406/img",
+   "externalUrl": "stremio:///detail/series/tt11324406"
+  },
+  {
+   "name": "The Knick",
+   "description": "The Knick · 2014–2015 · IMDb 8.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt2937900/img",
+   "externalUrl": "stremio:///detail/series/tt2937900"
+  },
+  {
+   "name": "Adventure Time",
+   "description": "Adventure Time · 2010–2018 · IMDb 8.7",
+   "thumbnail": "https://images.metahub.space/background/small/tt1305826/img",
+   "externalUrl": "stremio:///detail/series/tt1305826"
+  },
+  {
+   "name": "Curb Your Enthusiasm",
+   "description": "Curb Your Enthusiasm · 2000–2024 · IMDb 8.8",
+   "thumbnail": "https://images.metahub.space/background/small/tt0264235/img",
+   "externalUrl": "stremio:///detail/series/tt0264235"
+  },
+  {
+   "name": "The Fresh Prince of Bel-Air",
+   "description": "The Fresh Prince of Bel-Air · 1990–1996 · IMDb 7.9",
+   "thumbnail": "https://images.metahub.space/background/small/tt0098800/img",
+   "externalUrl": "stremio:///detail/series/tt0098800"
+  },
+  {
+   "name": "Superman & Lois",
+   "description": "Superman & Lois · 2021–2024 · IMDb 7.8",
+   "thumbnail": "https://images.metahub.space/background/small/tt11192306/img",
+   "externalUrl": "stremio:///detail/series/tt11192306"
+  },
+  {
+   "name": "Insecure",
+   "description": "Insecure · 2016–2021 · IMDb 8.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt5024912/img",
+   "externalUrl": "stremio:///detail/series/tt5024912"
+  },
+  {
+   "name": "Sherlock",
+   "description": "Sherlock · 2010–2017 · IMDb 9.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt1475582/img",
+   "externalUrl": "stremio:///detail/series/tt1475582"
+  },
+  {
+   "name": "Thomas & Friends",
+   "description": "Thomas & Friends · 1983–2026 · IMDb 6.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt0086815/img",
+   "externalUrl": "stremio:///detail/series/tt0086815"
+  },
+  {
+   "name": "Bookie",
+   "description": "Bookie · 2023–2025 · IMDb 7.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt22485826/img",
+   "externalUrl": "stremio:///detail/series/tt22485826"
+  },
+  {
+   "name": "The O.C.",
+   "description": "The O.C. · 2003–2007 · IMDb 7.6",
+   "thumbnail": "https://images.metahub.space/background/small/tt0362359/img",
+   "externalUrl": "stremio:///detail/series/tt0362359"
+  },
+  {
+   "name": "The Flight Attendant",
+   "description": "The Flight Attendant · 2020–2022 · IMDb 7.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt7569576/img",
+   "externalUrl": "stremio:///detail/series/tt7569576"
+  },
+  {
+   "name": "Veep",
+   "description": "Veep · 2012–2019 · IMDb 8.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt1759761/img",
+   "externalUrl": "stremio:///detail/series/tt1759761"
+  },
+  {
+   "name": "Teen Titans Go!",
+   "description": "Teen Titans Go! · 2013– · IMDb 5.8",
+   "thumbnail": "https://images.metahub.space/background/small/tt2771780/img",
+   "externalUrl": "stremio:///detail/series/tt2771780"
+  },
+  {
+   "name": "Love & Death",
+   "description": "Love & Death · 2023 · IMDb 7.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt14586350/img",
+   "externalUrl": "stremio:///detail/series/tt14586350"
+  },
+  {
+   "name": "Steven Universe",
+   "description": "Steven Universe · 2013–2019 · IMDb 8.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt3061046/img",
+   "externalUrl": "stremio:///detail/series/tt3061046"
+  },
+  {
+   "name": "Love Has Won: The Cult of Mother God",
+   "description": "Love Has Won: The Cult of Mother God · 2023 · IMDb 7.2",
+   "thumbnail": "https://images.metahub.space/background/small/tt14832124/img",
+   "externalUrl": "stremio:///detail/series/tt14832124"
+  },
+  {
+   "name": "Smiling Friends",
+   "description": "Smiling Friends · 2020–2026 · IMDb 8.5",
+   "thumbnail": "https://images.metahub.space/background/small/tt12074628/img",
+   "externalUrl": "stremio:///detail/series/tt12074628"
+  },
+  {
+   "name": "The Tourist",
+   "description": "The Tourist · 2022–2024 · IMDb 7.1",
+   "thumbnail": "https://images.metahub.space/background/small/tt11847842/img",
+   "externalUrl": "stremio:///detail/series/tt11847842"
+  },
+  {
+   "name": "Perry Mason",
+   "description": "Perry Mason · 2020–2023 · IMDb 7.6",
+   "thumbnail": "https://images.metahub.space/background/small/tt2077823/img",
+   "externalUrl": "stremio:///detail/series/tt2077823"
+  },
+  {
+   "name": "The Jinx: The Life and Deaths of Robert Durst",
+   "description": "The Jinx: The Life and Deaths of Robert Durst · 2015–2024 · IMDb 8.6",
+   "thumbnail": "https://images.metahub.space/background/small/tt4299972/img",
+   "externalUrl": "stremio:///detail/series/tt4299972"
+  },
+  {
+   "name": "Treme",
+   "description": "Treme · 2010–2013 · IMDb 8.3",
+   "thumbnail": "https://images.metahub.space/background/small/tt1279972/img",
+   "externalUrl": "stremio:///detail/series/tt1279972"
+  },
+  {
+   "name": "Mr. Bean: The Animated Series",
+   "description": "Mr. Bean: The Animated Series · 2002–2026 · IMDb 6.9",
+   "thumbnail": "https://images.metahub.space/background/small/tt0280277/img",
+   "externalUrl": "stremio:///detail/series/tt0280277"
+  },
+  {
+   "name": "Looney Tunes Cartoons",
+   "description": "Looney Tunes Cartoons · 2019–2024 · IMDb 8.0",
+   "thumbnail": "https://images.metahub.space/background/small/tt8543208/img",
+   "externalUrl": "stremio:///detail/series/tt8543208"
+  },
+  {
+   "name": "Selena + Chef",
+   "description": "Selena + Chef · 2020–2022 · IMDb 8.2",
+   "thumbnail": "https://images.metahub.space/background/small/tt12564744/img",
+   "externalUrl": "stremio:///detail/series/tt12564744"
+  },
+  {
+   "name": "The Amazing World of Gumball",
+   "description": "The Amazing World of Gumball · 2011–2019 · IMDb 8.4",
+   "thumbnail": "https://images.metahub.space/background/small/tt1942683/img",
+   "externalUrl": "stremio:///detail/series/tt1942683"
   }
  ]
 }
