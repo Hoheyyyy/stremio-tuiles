@@ -12,6 +12,501 @@
     "name": "Voir en grille d'affiches",
     "category": "Ouvrir",
     "url": "stremio:///discover/https%3A%2F%2F7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club%2FbmZ4LGRucCxhbXAsaGJtLGF0cCxjcGQ6OkZSOjE3OTg0OTI4MjAyNjc6MDowOg%253D%253D%2Fmanifest.json/movie/amp"
+   },
+   {
+    "name": "It's a Wonderful Life",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0038650"
+   },
+   {
+    "name": "Die Hard",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0095016"
+   },
+   {
+    "name": "Elf",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0319343"
+   },
+   {
+    "name": "White Christmas",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0047673"
+   },
+   {
+    "name": "Verity",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt32261958"
+   },
+   {
+    "name": "Scrooged",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0096061"
+   },
+   {
+    "name": "Passenger",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt33763941"
+   },
+   {
+    "name": "Miracle on 34th Street",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0039628"
+   },
+   {
+    "name": "Project Hail Mary",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt12042730"
+   },
+   {
+    "name": "Bad Santa",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0307987"
+   },
+   {
+    "name": "The Family Stone",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0356680"
+   },
+   {
+    "name": "Jingle All the Way",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0116705"
+   },
+   {
+    "name": "The Retirement Plan",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt14827638"
+   },
+   {
+    "name": "The Man with the Bag",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt16995302"
+   },
+   {
+    "name": "Krampus",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt3850590"
+   },
+   {
+    "name": "I'll See You in My Dreams",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt3236120"
+   },
+   {
+    "name": "Red One",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt14948432"
+   },
+   {
+    "name": "Emmet Otter's Jug-Band Christmas",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0075988"
+   },
+   {
+    "name": "This Is Christmas",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt22302170"
+   },
+   {
+    "name": "Little Bone Lodge",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt19858164"
+   },
+   {
+    "name": "Aporia",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt8511466"
+   },
+   {
+    "name": "The Ref",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0110955"
+   },
+   {
+    "name": "The Beekeeper",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt15314262"
+   },
+   {
+    "name": "The Sheep Detectives",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt32565993"
+   },
+   {
+    "name": "The Ultimate Gift",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0482629"
+   },
+   {
+    "name": "Rocky",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0075148"
+   },
+   {
+    "name": "Jebus",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt36590996"
+   },
+   {
+    "name": "A Christmas Carol",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0216621"
+   },
+   {
+    "name": "The Kink",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt38133398"
+   },
+   {
+    "name": "Holiday Inn",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0034862"
+   },
+   {
+    "name": "Monster",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt23736044"
+   },
+   {
+    "name": "Thunderbolt and Lightfoot",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0072288"
+   },
+   {
+    "name": "Hang 'Em High",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0061747"
+   },
+   {
+    "name": "Noises Off...",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0105017"
+   },
+   {
+    "name": "The Floaters",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt31145438"
+   },
+   {
+    "name": "The Bishop's Wife",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0039190"
+   },
+   {
+    "name": "Christmas in Connecticut",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0037595"
+   },
+   {
+    "name": "Before I Fall",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1691916"
+   },
+   {
+    "name": "The Last Waltz",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0077838"
+   },
+   {
+    "name": "The Artifice Girl",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt20859464"
+   },
+   {
+    "name": "10 Good Men",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt41162785"
+   },
+   {
+    "name": "Black Christmas",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0071222"
+   },
+   {
+    "name": "Clean Hands",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt36271247"
+   },
+   {
+    "name": "Gone in the Night",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt15426294"
+   },
+   {
+    "name": "The World Will Tremble",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt26595906"
+   },
+   {
+    "name": "Under the Silver Lake",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt5691670"
+   },
+   {
+    "name": "Son in Law",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0108186"
+   },
+   {
+    "name": "Hundreds of Beavers",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt12818328"
+   },
+   {
+    "name": "Italian Studies",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt9893084"
+   },
+   {
+    "name": "Emily the Criminal",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt15255876"
+   },
+   {
+    "name": "A Christmas Carol",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1067106"
+   },
+   {
+    "name": "The Apartment",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0053604"
+   },
+   {
+    "name": "Gambit",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0060445"
+   },
+   {
+    "name": "Remember the Night",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0032981"
+   },
+   {
+    "name": "Knightfall",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt28224861"
+   },
+   {
+    "name": "It Happened on Fifth Avenue",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0039502"
+   },
+   {
+    "name": "Blade Runner 2049",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1856101"
+   },
+   {
+    "name": "Last Holiday",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0408985"
+   },
+   {
+    "name": "A Midnight Clear",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0102443"
+   },
+   {
+    "name": "Anna and the Apocalypse",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt6433880"
+   },
+   {
+    "name": "The Strangers: Chapter 3",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt28682323"
+   },
+   {
+    "name": "The Thin Red Line",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0120863"
+   },
+   {
+    "name": "Zulu",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0058777"
+   },
+   {
+    "name": "The Way of the Gun",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0202677"
+   },
+   {
+    "name": "Some Kind of Heaven",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt11358166"
+   },
+   {
+    "name": "The Affair",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt8255890"
+   },
+   {
+    "name": "Dear Santa",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt2396431"
+   },
+   {
+    "name": "Bank of Dave",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt14308636"
+   },
+   {
+    "name": "Clashing Through the Snow",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt39316936"
+   },
+   {
+    "name": "No Hard Feelings",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt15671028"
+   },
+   {
+    "name": "Carol",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt2402927"
+   },
+   {
+    "name": "Harry Brown",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1289406"
+   },
+   {
+    "name": "Bad Santa 2",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1798603"
+   },
+   {
+    "name": "Master Gardener",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt15342244"
+   },
+   {
+    "name": "What They Had",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt6662736"
+   },
+   {
+    "name": "Do Us Part",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt35936560"
+   },
+   {
+    "name": "Garden Party",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0828393"
+   },
+   {
+    "name": "The Correspondent",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt31728562"
+   },
+   {
+    "name": "The Good Mother",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt21222462"
+   },
+   {
+    "name": "Pixie",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt10831086"
+   },
+   {
+    "name": "Love of Your Life",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt34384900"
+   },
+   {
+    "name": "Shadow in the Cloud",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt9691136"
+   },
+   {
+    "name": "Wuthering Heights",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt32897959"
+   },
+   {
+    "name": "Hardcore",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0396630"
+   },
+   {
+    "name": "What Lurks Beneath",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt21417490"
+   },
+   {
+    "name": "Jeffrey",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0113464"
+   },
+   {
+    "name": "The Nutcracker",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0107719"
+   },
+   {
+    "name": "Toast",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1658851"
+   },
+   {
+    "name": "The Aviary",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt17372462"
+   },
+   {
+    "name": "12 Angry Men",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0050083"
+   },
+   {
+    "name": "Mayday",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt11271800"
+   },
+   {
+    "name": "Family",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt30834999"
+   },
+   {
+    "name": "Animal Farm",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0047834"
+   },
+   {
+    "name": "I Remember You",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt2654522"
+   },
+   {
+    "name": "Crime 101",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt32430579"
+   },
+   {
+    "name": "The Nativity Story",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0762121"
+   },
+   {
+    "name": "Piggy",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt10399608"
+   },
+   {
+    "name": "All Night Wrong",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt18316986"
+   },
+   {
+    "name": "Inheritance",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt7923220"
    }
   ]
  }

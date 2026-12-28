@@ -12,6 +12,496 @@
     "name": "Voir en grille d'affiches",
     "category": "Ouvrir",
     "url": "stremio:///discover/https%3A%2F%2F7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club%2FbmZ4LGRucCxhbXAsaGJtLGF0cCxjcGQ6OkZSOjE3OTg0OTI4MjAyNjc6MDowOg%253D%253D%2Fmanifest.json/movie/nfx"
+   },
+   {
+    "name": "The Further Mis-Adventures of Cliff Booth",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt36408401"
+   },
+   {
+    "name": "Love Actually",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0314331"
+   },
+   {
+    "name": "Ray Gunn",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt18270542"
+   },
+   {
+    "name": "The Holiday",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0457939"
+   },
+   {
+    "name": "Nosferatu",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt5040012"
+   },
+   {
+    "name": "Dune: Part Two",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt15239678"
+   },
+   {
+    "name": "How the Grinch Stole Christmas",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0170016"
+   },
+   {
+    "name": "The Polar Express",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0338348"
+   },
+   {
+    "name": "Klaus",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt4729430"
+   },
+   {
+    "name": "The Grinch",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt2709692"
+   },
+   {
+    "name": "Mystic River",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0327056"
+   },
+   {
+    "name": "The Wild Robot",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt29623480"
+   },
+   {
+    "name": "Wallace & Gromit: Vengeance Most Fowl",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt17163970"
+   },
+   {
+    "name": "Last Christmas",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt8623904"
+   },
+   {
+    "name": "Novocaine",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt29603959"
+   },
+   {
+    "name": "Wicked",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1262426"
+   },
+   {
+    "name": "Nativity!",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1242447"
+   },
+   {
+    "name": "How to Train Your Dragon: The Hidden World",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt2386490"
+   },
+   {
+    "name": "The Mule",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt7959026"
+   },
+   {
+    "name": "Devil in a Blue Dress",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0112857"
+   },
+   {
+    "name": "Krampus",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt3850590"
+   },
+   {
+    "name": "Click & Collect",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt9217716"
+   },
+   {
+    "name": "En nombre de otro",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt38973703"
+   },
+   {
+    "name": "Arrival",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt2543164"
+   },
+   {
+    "name": "Interstellar",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0816692"
+   },
+   {
+    "name": "The Christmas Chronicles",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt2990140"
+   },
+   {
+    "name": "What Did Jack Do?",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt11644096"
+   },
+   {
+    "name": "Green Book",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt6966692"
+   },
+   {
+    "name": "People We Meet on Vacation",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt22740896"
+   },
+   {
+    "name": "Deck the Halls",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0790604"
+   },
+   {
+    "name": "'Tis So Sweet",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt38884617"
+   },
+   {
+    "name": "Everything's Going to Be Great",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt27560723"
+   },
+   {
+    "name": "That Christmas",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt14855468"
+   },
+   {
+    "name": "Conclave",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt20215234"
+   },
+   {
+    "name": "Revenge",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt39384188"
+   },
+   {
+    "name": "The Mosquito Bowl",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt36413910"
+   },
+   {
+    "name": "Wasteman",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt29028515"
+   },
+   {
+    "name": "The Watchers",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt26736843"
+   },
+   {
+    "name": "Tenet",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt6723592"
+   },
+   {
+    "name": "Wolf Man",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt4216984"
+   },
+   {
+    "name": "Go",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0139239"
+   },
+   {
+    "name": "The Matrix",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0133093"
+   },
+   {
+    "name": "Annabelle: Creation",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt5140878"
+   },
+   {
+    "name": "Remarkably Bright Creatures",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt33100314"
+   },
+   {
+    "name": "The Trust",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt37379455"
+   },
+   {
+    "name": "1917",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt8579674"
+   },
+   {
+    "name": "The Lego Movie",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1490017"
+   },
+   {
+    "name": "Forrest Gump",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0109830"
+   },
+   {
+    "name": "Ocean's Eleven",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0240772"
+   },
+   {
+    "name": "Fred Claus",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0486583"
+   },
+   {
+    "name": "Miss Congeniality",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0212346"
+   },
+   {
+    "name": "The Brutalist",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt8999762"
+   },
+   {
+    "name": "La La Land",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt3783958"
+   },
+   {
+    "name": "Short Circuit 2",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0096101"
+   },
+   {
+    "name": "Spider-Man",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0145487"
+   },
+   {
+    "name": "Anna and the Apocalypse",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt6433880"
+   },
+   {
+    "name": "Under the Shadow",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt4273292"
+   },
+   {
+    "name": "The Stranger",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt11897478"
+   },
+   {
+    "name": "How to Train Your Dragon",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0892769"
+   },
+   {
+    "name": "Willy Wonka & the Chocolate Factory",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0067992"
+   },
+   {
+    "name": "The Replacement Killers",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0120008"
+   },
+   {
+    "name": "Evelyn",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt8793990"
+   },
+   {
+    "name": "Zodiac",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0443706"
+   },
+   {
+    "name": "Chicken Run: Dawn of the Nugget",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt8337264"
+   },
+   {
+    "name": "Nobody",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt7888964"
+   },
+   {
+    "name": "Shaun the Sheep: The Flight Before Christmas",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt15857304"
+   },
+   {
+    "name": "Daybreakers",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0433362"
+   },
+   {
+    "name": "Kung Fu Panda",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0441773"
+   },
+   {
+    "name": "Hail Mary",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt44090225"
+   },
+   {
+    "name": "Secrets",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt39370903"
+   },
+   {
+    "name": "Anora",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt28607951"
+   },
+   {
+    "name": "The Best Christmas Pageant Ever",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt2347285"
+   },
+   {
+    "name": "Smile 2",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt29268110"
+   },
+   {
+    "name": "The Notebook",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0332280"
+   },
+   {
+    "name": "Animals",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt31049299"
+   },
+   {
+    "name": "The Chosen: The Three Kings",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt51000136"
+   },
+   {
+    "name": "It",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1396484"
+   },
+   {
+    "name": "Steps",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt14413964"
+   },
+   {
+    "name": "Gravity",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1454468"
+   },
+   {
+    "name": "A Deadly Affair: The Pamela Smart Story",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt51547873"
+   },
+   {
+    "name": "Inception",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1375666"
+   },
+   {
+    "name": "Godzilla X Kong: The New Empire",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt14539740"
+   },
+   {
+    "name": "Multiplicity",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0117108"
+   },
+   {
+    "name": "Mud",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1935179"
+   },
+   {
+    "name": "A League of Their Own",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0104694"
+   },
+   {
+    "name": "Aftersun",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt19770238"
+   },
+   {
+    "name": "The Storm",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt37070354"
+   },
+   {
+    "name": "Voicemails for Isabelle",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt10375624"
+   },
+   {
+    "name": "The Conjuring",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1457767"
+   },
+   {
+    "name": "Furiosa: A Mad Max Saga",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt12037194"
+   },
+   {
+    "name": "I Came By",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt15083184"
+   },
+   {
+    "name": "One of Them Days",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt32221196"
+   },
+   {
+    "name": "Tyson Fury",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt50307351"
+   },
+   {
+    "name": "Harry Potter: A History of Magic",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt7783322"
+   },
+   {
+    "name": "Seven",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0114369"
+   },
+   {
+    "name": "The Baddest Speechwriter of All",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt39196105"
+   },
+   {
+    "name": "A Prayer Before Dawn",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt4080956"
+   },
+   {
+    "name": "The 5th Wave",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt2304933"
    }
   ]
  }
