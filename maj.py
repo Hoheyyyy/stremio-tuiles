@@ -40,12 +40,11 @@ def main():
                      description=f"{l} disponibles sur {n} en France." if c else f"{l} populaires absents des listes des six plateformes.".replace("Séries populaires absents", "Séries populaires absentes"))
             metas.append(m)
             grille = f"{CAT if c else CINE}/manifest.json"
-            sorties[f"meta/movie/{tid}.json"] = {"meta": {**m, "links": [dict(name="Voir en grille d'affiches", category="Ouvrir",
-                url=f"stremio:///discover/{quote(grille, safe='')}/{t}/{c or 'top'}")]}}
-            sorties[f"stream/movie/{tid}.json"] = {"streams": [dict(
-                name=x["name"], description=" · ".join(str(v) for v in (x["name"], x.get("releaseInfo"), x.get("imdbRating") and f"IMDb {x['imdbRating']}") if v),
-                thumbnail=f"https://images.metahub.space/background/small/{x['id']}/img",
-                externalUrl=f"stremio:///detail/{t}/{x['id']}") for x in titres]}
+            liens = [dict(name="Voir en grille d'affiches", category="Ouvrir",
+                          url=f"stremio:///discover/{quote(grille, safe='')}/{t}/{c or 'top'}")]
+            liens += [dict(name=x["name"], category=l, url=f"stremio:///detail/{t}/{x['id']}") for x in titres]
+            sorties[f"meta/movie/{tid}.json"] = {"meta": {**m, "links": liens}}
+            sorties[f"stream/movie/{tid}.json"] = {"streams": []}
         sorties[f"catalog/{t}/plateformes-{k}.json"] = {"metas": metas}
     for chemin, objet in sorties.items():
         ecrire(chemin, objet)
