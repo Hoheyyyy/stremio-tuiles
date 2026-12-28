@@ -1,0 +1,58 @@
+{
+ "metas": [
+  {
+   "id": "tuile_netflix",
+   "type": "movie",
+   "name": "Netflix",
+   "poster": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/img/netflix.png",
+   "posterShape": "landscape",
+   "background": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/img/netflix-fond.png",
+   "description": "Films et séries disponibles sur Netflix en France."
+  },
+  {
+   "id": "tuile_disney",
+   "type": "movie",
+   "name": "Disney+",
+   "poster": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/img/disney.png",
+   "posterShape": "landscape",
+   "background": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/img/disney-fond.png",
+   "description": "Films et séries disponibles sur Disney+ en France."
+  },
+  {
+   "id": "tuile_prime",
+   "type": "movie",
+   "name": "Prime Video",
+   "poster": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/img/prime.png",
+   "posterShape": "landscape",
+   "background": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/img/prime-fond.png",
+   "description": "Films et séries disponibles sur Prime Video en France."
+  },
+  {
+   "id": "tuile_appletv",
+   "type": "movie",
+   "name": "Apple TV+",
+   "poster": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/img/appletv.png",
+   "posterShape": "landscape",
+   "background": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/img/appletv-fond.png",
+   "description": "Films et séries disponibles sur Apple TV+ en France."
+  },
+  {
+   "id": "tuile_hbomax",
+   "type": "movie",
+   "name": "HBO Max",
+   "poster": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/img/hbomax.png",
+   "posterShape": "landscape",
+   "background": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/img/hbomax-fond.png",
+   "description": "Films et séries disponibles sur HBO Max en France."
+  },
+  {
+   "id": "tuile_canal",
+   "type": "movie",
+   "name": "Canal+",
+   "poster": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/img/canal.png",
+   "posterShape": "landscape",
+   "background": "https://raw.githubusercontent.com/Hoheyyyy/stremio-tuiles/main/img/canal-fond.png",
+   "description": "Films et séries disponibles sur Canal+ en France."
+  }
+ ]
+}
