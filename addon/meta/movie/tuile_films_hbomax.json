@@ -39,11 +39,6 @@
     "url": "stremio:///detail/movie/tt3183660"
    },
    {
-    "name": "Fantastic Beasts: The Crimes of Grindelwald",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt4123430"
-   },
-   {
     "name": "Harry Potter and the Chamber of Secrets: Full-Cast Edition - Book 2",
     "category": "Films",
     "url": "stremio:///detail/movie/tt32397687"
@@ -69,6 +64,11 @@
     "url": "stremio:///detail/movie/tt0385887"
    },
    {
+    "name": "Fantastic Beasts: The Crimes of Grindelwald",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt4123430"
+   },
+   {
     "name": "Harry Potter and the Prisoner of Azkaban",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0304141"
@@ -82,11 +82,6 @@
     "name": "The Shawshank Redemption",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0111161"
-   },
-   {
-    "name": "Unpregnant",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt10556022"
    },
    {
     "name": "Harry Potter and the Deathly Hallows: Part 1",
@@ -134,14 +129,14 @@
     "url": "stremio:///detail/movie/tt32397749"
    },
    {
+    "name": "Unpregnant",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt10556022"
+   },
+   {
     "name": "The Lord of the Rings: The Two Towers",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0167261"
-   },
-   {
-    "name": "The Inventor: Out for Blood in Silicon Valley",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt8488126"
    },
    {
     "name": "Batman Begins",
@@ -194,6 +189,11 @@
     "url": "stremio:///detail/movie/tt1510938"
    },
    {
+    "name": "The Little Things",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt10016180"
+   },
+   {
     "name": "8-Bit Christmas",
     "category": "Films",
     "url": "stremio:///detail/movie/tt11540284"
@@ -224,9 +224,9 @@
     "url": "stremio:///detail/movie/tt0853153"
    },
    {
-    "name": "Making of Zack Snyder's Justice League",
+    "name": "Zack Snyder's Justice League",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt14761628"
+    "url": "stremio:///detail/movie/tt12361974"
    },
    {
     "name": "Knives Out",
@@ -274,6 +274,11 @@
     "url": "stremio:///detail/movie/tt2802154"
    },
    {
+    "name": "The Inventor: Out for Blood in Silicon Valley",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt8488126"
+   },
+   {
     "name": "Just Mercy",
     "category": "Films",
     "url": "stremio:///detail/movie/tt4916630"
@@ -299,14 +304,14 @@
     "url": "stremio:///detail/movie/tt0062622"
    },
    {
-    "name": "The Forever Prisoner",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt16154112"
-   },
-   {
     "name": "Braven",
     "category": "Films",
     "url": "stremio:///detail/movie/tt5001754"
+   },
+   {
+    "name": "The Forever Prisoner",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt16154112"
    },
    {
     "name": "South Park: Bigger, Longer & Uncut",
@@ -479,14 +484,14 @@
     "url": "stremio:///detail/movie/tt5563334"
    },
    {
+    "name": "The Riot Club",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt2717860"
+   },
+   {
     "name": "Godzilla vs. Kong",
     "category": "Films",
     "url": "stremio:///detail/movie/tt5034838"
-   },
-   {
-    "name": "The Slow Hustle",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt14810616"
    },
    {
     "name": "The Iron Lady",
@@ -499,19 +504,14 @@
     "url": "stremio:///detail/movie/tt3169706"
    },
    {
+    "name": "The Slow Hustle",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt14810616"
+   },
+   {
     "name": "V for Vendetta",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0434409"
-   },
-   {
-    "name": "The Road Warrior",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0082694"
-   },
-   {
-    "name": "Elephant",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0363589"
    }
   ]
  }

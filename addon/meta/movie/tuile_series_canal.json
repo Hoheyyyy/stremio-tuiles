@@ -39,6 +39,11 @@
     "url": "stremio:///detail/series/tt11041332"
    },
    {
+    "name": "Ulysse 31",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0131190"
+   },
+   {
     "name": "Meurtres à...",
     "category": "Séries",
     "url": "stremio:///detail/series/tt4571004"
@@ -47,11 +52,6 @@
     "name": "Blue Lights",
     "category": "Séries",
     "url": "stremio:///detail/series/tt14466018"
-   },
-   {
-    "name": "Ulysse 31",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0131190"
    },
    {
     "name": "The White Lotus",
@@ -82,11 +82,6 @@
     "name": "Empathie",
     "category": "Séries",
     "url": "stremio:///detail/series/tt32827662"
-   },
-   {
-    "name": "The Mysterious Cities of Gold",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0122356"
    },
    {
     "name": "Gomorrah",
@@ -129,14 +124,14 @@
     "url": "stremio:///detail/series/tt11389652"
    },
    {
+    "name": "The Mysterious Cities of Gold",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0122356"
+   },
+   {
     "name": "The Agency",
     "category": "Séries",
     "url": "stremio:///detail/series/tt26656917"
-   },
-   {
-    "name": "The Torch, the Adventurers of Chupacabra",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt20723358"
    },
    {
     "name": "Hippocrate",
@@ -174,9 +169,9 @@
     "url": "stremio:///detail/series/tt0072562"
    },
    {
-    "name": "Gomorrah: The Origins",
+    "name": "The Torch, the Adventurers of Chupacabra",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt38876090"
+    "url": "stremio:///detail/series/tt20723358"
    },
    {
     "name": "The Bureau",
@@ -204,19 +199,9 @@
     "url": "stremio:///detail/series/tt10383046"
    },
    {
-    "name": "Terminal",
+    "name": "Gomorrah: The Origins",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt31712029"
-   },
-   {
-    "name": "Platane",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt2040020"
-   },
-   {
-    "name": "Snake Killer",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt38044662"
+    "url": "stremio:///detail/series/tt38876090"
    },
    {
     "name": "ZeroZeroZero",
@@ -224,9 +209,14 @@
     "url": "stremio:///detail/series/tt8332438"
    },
    {
-    "name": "The Young Pope",
+    "name": "Snake Killer",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt3655448"
+    "url": "stremio:///detail/series/tt38044662"
+   },
+   {
+    "name": "Terminal",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt31712029"
    },
    {
     "name": "Maison close",
@@ -244,9 +234,9 @@
     "url": "stremio:///detail/series/tt10405370"
    },
    {
-    "name": "Midsomer Murders",
+    "name": "Platane",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0118401"
+    "url": "stremio:///detail/series/tt2040020"
    },
    {
     "name": "Detective Montalbano",
@@ -309,6 +299,11 @@
     "url": "stremio:///detail/series/tt0810788"
    },
    {
+    "name": "The Young Pope",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt3655448"
+   },
+   {
     "name": "Baron noir",
     "category": "Séries",
     "url": "stremio:///detail/series/tt4835480"
@@ -324,14 +319,14 @@
     "url": "stremio:///detail/series/tt26246248"
    },
    {
-    "name": "Dark Winds",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt15017118"
-   },
-   {
     "name": "Paris Police 1900",
     "category": "Séries",
     "url": "stremio:///detail/series/tt10840070"
+   },
+   {
+    "name": "King & Conqueror",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt30221531"
    },
    {
     "name": "The Eclipse",
@@ -359,16 +354,6 @@
     "url": "stremio:///detail/series/tt6180392"
    },
    {
-    "name": "Conflict",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt27579939"
-   },
-   {
-    "name": "King & Conqueror",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt30221531"
-   },
-   {
     "name": "SOKO Linz",
     "category": "Séries",
     "url": "stremio:///detail/series/tt17544192"
@@ -382,6 +367,11 @@
     "name": "La Flamme",
     "category": "Séries",
     "url": "stremio:///detail/series/tt13286778"
+   },
+   {
+    "name": "Conflict",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt27579939"
    },
    {
     "name": "Vera",
@@ -399,11 +389,6 @@
     "url": "stremio:///detail/series/tt18974452"
    },
    {
-    "name": "Towards Zero",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt31438355"
-   },
-   {
     "name": "Lost Media",
     "category": "Séries",
     "url": "stremio:///detail/series/tt38225248"
@@ -419,19 +404,29 @@
     "url": "stremio:///detail/series/tt3747572"
    },
    {
+    "name": "This Is Not a Murder Mystery",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt16528504"
+   },
+   {
     "name": "Foyle's War",
     "category": "Séries",
     "url": "stremio:///detail/series/tt0310455"
    },
    {
-    "name": "Maria Wern",
+    "name": "Towards Zero",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt32369669"
+    "url": "stremio:///detail/series/tt31438355"
    },
    {
-    "name": "This Is Not a Murder Mystery",
+    "name": "Murder in Sweden",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt16528504"
+    "url": "stremio:///detail/series/tt1129398"
+   },
+   {
+    "name": "Midsomer Murders",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0118401"
    },
    {
     "name": "Homicide: Life on the Street",

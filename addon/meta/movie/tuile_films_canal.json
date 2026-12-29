@@ -119,6 +119,11 @@
     "url": "stremio:///detail/movie/tt0068699"
    },
    {
+    "name": "Sully",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt3263904"
+   },
+   {
     "name": "The Housemaid",
     "category": "Films",
     "url": "stremio:///detail/movie/tt27543632"
@@ -137,21 +142,6 @@
     "name": "Hamnet",
     "category": "Films",
     "url": "stremio:///detail/movie/tt14905854"
-   },
-   {
-    "name": "Sicario: Day of the Soldado",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt5052474"
-   },
-   {
-    "name": "White Hunter Black Heart",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0100928"
-   },
-   {
-    "name": "Sully",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt3263904"
    },
    {
     "name": "Triple 9",
@@ -174,6 +164,11 @@
     "url": "stremio:///detail/movie/tt8367814"
    },
    {
+    "name": "Sicario: Day of the Soldado",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt5052474"
+   },
+   {
     "name": "Heat",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0113277"
@@ -182,6 +177,11 @@
     "name": "The Prestige",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0482571"
+   },
+   {
+    "name": "White Hunter Black Heart",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0100928"
    },
    {
     "name": "The Long Walk",
@@ -199,14 +199,14 @@
     "url": "stremio:///detail/movie/tt32141377"
    },
    {
-    "name": "Lux Æterna",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt10272534"
-   },
-   {
     "name": "Guru",
     "category": "Films",
     "url": "stremio:///detail/movie/tt31777964"
+   },
+   {
+    "name": "Les K d'Or",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt35568188"
    },
    {
     "name": "Weapons",
@@ -229,11 +229,6 @@
     "url": "stremio:///detail/movie/tt0109440"
    },
    {
-    "name": "Flags of Our Fathers",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0418689"
-   },
-   {
     "name": "Once Upon a Time in America",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0087843"
@@ -247,6 +242,11 @@
     "name": "The Big Lebowski",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0118715"
+   },
+   {
+    "name": "J. Edgar",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1616195"
    },
    {
     "name": "Marsupilami",
@@ -289,6 +289,11 @@
     "url": "stremio:///detail/movie/tt24950660"
    },
    {
+    "name": "Lux Æterna",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt10272534"
+   },
+   {
     "name": "Django Unchained",
     "category": "Films",
     "url": "stremio:///detail/movie/tt1853728"
@@ -302,6 +307,11 @@
     "name": "Wuthering Heights",
     "category": "Films",
     "url": "stremio:///detail/movie/tt32897959"
+   },
+   {
+    "name": "Flags of Our Fathers",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0418689"
    },
    {
     "name": "The Children of the Resistance",
@@ -337,11 +347,6 @@
     "name": "Donnie Darko",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0246578"
-   },
-   {
-    "name": "Cold Storage",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt8879928"
    },
    {
     "name": "Green Book",
@@ -409,11 +414,6 @@
     "url": "stremio:///detail/movie/tt0206634"
    },
    {
-    "name": "Ace of Aces",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0083580"
-   },
-   {
     "name": "Flashback to the 80s",
     "category": "Films",
     "url": "stremio:///detail/movie/tt37319567"
@@ -434,6 +434,16 @@
     "url": "stremio:///detail/movie/tt19847976"
    },
    {
+    "name": "Cold Storage",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt8879928"
+   },
+   {
+    "name": "L'Infiltrée",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt38781723"
+   },
+   {
     "name": "Requiem for a Dream",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0180093"
@@ -449,14 +459,14 @@
     "url": "stremio:///detail/movie/tt27721490"
    },
    {
-    "name": "Chers parents",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt35405429"
-   },
-   {
     "name": "Showgirls",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0114436"
+   },
+   {
+    "name": "Now You See Me: Now You Don't",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt4712810"
    },
    {
     "name": "Miami Vice",
@@ -479,11 +489,6 @@
     "url": "stremio:///detail/movie/tt0096895"
    },
    {
-    "name": "Les K d'Or",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt35568188"
-   },
-   {
     "name": "The Fence",
     "category": "Films",
     "url": "stremio:///detail/movie/tt33837526"
@@ -494,6 +499,11 @@
     "url": "stremio:///detail/movie/tt32553661"
    },
    {
+    "name": "Blow Out",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0082085"
+   },
+   {
     "name": "Open Your Eyes",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0125659"
@@ -502,16 +512,6 @@
     "name": "Bazaar (Murder in the Building)",
     "category": "Films",
     "url": "stremio:///detail/movie/tt38814447"
-   },
-   {
-    "name": "Clint Eastwood: The Last Legend",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt23645538"
-   },
-   {
-    "name": "Mortal Kombat II",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt17490712"
    }
   ]
  }

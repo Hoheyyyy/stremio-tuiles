@@ -459,11 +459,6 @@
     "url": "stremio:///detail/series/tt32268630"
    },
    {
-    "name": "Ozark",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt5071412"
-   },
-   {
     "name": "Re: Zero - Starting Life in Another World",
     "category": "Séries",
     "url": "stremio:///detail/series/tt5607616"
@@ -512,6 +507,11 @@
     "name": "Pride and Prejudice",
     "category": "Séries",
     "url": "stremio:///detail/series/tt0112130"
+   },
+   {
+    "name": "Taboo",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt3647998"
    }
   ]
  }

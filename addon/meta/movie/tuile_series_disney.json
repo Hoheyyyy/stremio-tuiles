@@ -64,11 +64,6 @@
     "url": "stremio:///detail/series/tt44842745"
    },
    {
-    "name": "Reservation Dogs",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt13623580"
-   },
-   {
     "name": "The Night Manager",
     "category": "Séries",
     "url": "stremio:///detail/series/tt1399664"
@@ -97,6 +92,11 @@
     "name": "Unforgotten",
     "category": "Séries",
     "url": "stremio:///detail/series/tt4192812"
+   },
+   {
+    "name": "Reservation Dogs",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt13623580"
    },
    {
     "name": "Agatha All Along",
@@ -142,11 +142,6 @@
     "name": "Ghosts",
     "category": "Séries",
     "url": "stremio:///detail/series/tt11379026"
-   },
-   {
-    "name": "Perfect Wife: The Mysterious Disappearance of Sherri Papini",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt28493589"
    },
    {
     "name": "The IT Crowd",
@@ -199,14 +194,19 @@
     "url": "stremio:///detail/series/tt2249364"
    },
    {
-    "name": "Shaun the Sheep",
+    "name": "Mossy Bottom Shorts",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0983983"
+    "url": "stremio:///detail/series/tt9253298"
    },
    {
     "name": "Motherland",
     "category": "Séries",
     "url": "stremio:///detail/series/tt6006350"
+   },
+   {
+    "name": "Perfect Wife: The Mysterious Disappearance of Sherri Papini",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt28493589"
    },
    {
     "name": "Peep Show",
@@ -289,11 +289,6 @@
     "url": "stremio:///detail/series/tt1796960"
    },
    {
-    "name": "Cat's Eye",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt27445242"
-   },
-   {
     "name": "Criminal Minds",
     "category": "Séries",
     "url": "stremio:///detail/series/tt0452046"
@@ -304,9 +299,19 @@
     "url": "stremio:///detail/series/tt49910378"
    },
    {
+    "name": "Cat's Eye",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt27445242"
+   },
+   {
     "name": "Once Upon a Time",
     "category": "Séries",
     "url": "stremio:///detail/series/tt1843230"
+   },
+   {
+    "name": "The Hack",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt35615598"
    },
    {
     "name": "The Punisher",
@@ -394,9 +399,9 @@
     "url": "stremio:///detail/series/tt3230454"
    },
    {
-    "name": "Friends Like These: The Murder of Skylar Neese",
+    "name": "New Amsterdam",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt39635096"
+    "url": "stremio:///detail/series/tt7817340"
    },
    {
     "name": "Get Huge: Looksmaxxing to Death",
@@ -404,19 +409,9 @@
     "url": "stremio:///detail/series/tt50135019"
    },
    {
-    "name": "New Amsterdam",
+    "name": "Arrested Development",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt7817340"
-   },
-   {
-    "name": "Belgravia",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt9642982"
-   },
-   {
-    "name": "The Nest",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt9059820"
+    "url": "stremio:///detail/series/tt0367279"
    },
    {
     "name": "This Is Us",
@@ -482,6 +477,11 @@
     "name": "Scrubs",
     "category": "Séries",
     "url": "stremio:///detail/series/tt0285403"
+   },
+   {
+    "name": "The Orville",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt5691552"
    },
    {
     "name": "Andor",
