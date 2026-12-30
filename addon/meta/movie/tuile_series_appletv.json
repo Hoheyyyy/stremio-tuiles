@@ -84,6 +84,11 @@
     "url": "stremio:///detail/series/tt11280740"
    },
    {
+    "name": "Hijack",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt19854762"
+   },
+   {
     "name": "For All Mankind",
     "category": "Séries",
     "url": "stremio:///detail/series/tt7772588"
@@ -97,11 +102,6 @@
     "name": "Monarch: Legacy of Monsters",
     "category": "Séries",
     "url": "stremio:///detail/series/tt17220216"
-   },
-   {
-    "name": "Hijack",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt19854762"
    },
    {
     "name": "Lucky",
@@ -144,14 +144,14 @@
     "url": "stremio:///detail/series/tt21088136"
    },
    {
-    "name": "Lessons in Chemistry",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt13911628"
-   },
-   {
     "name": "Down Cemetery Road",
     "category": "Séries",
     "url": "stremio:///detail/series/tt32132630"
+   },
+   {
+    "name": "Masters of the Air",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt2640044"
    },
    {
     "name": "Brothers",
@@ -162,6 +162,11 @@
     "name": "Star City",
     "category": "Séries",
     "url": "stremio:///detail/series/tt32140872"
+   },
+   {
+    "name": "Lessons in Chemistry",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt13911628"
    },
    {
     "name": "The Morning Show",
@@ -184,11 +189,6 @@
     "url": "stremio:///detail/series/tt18988142"
    },
    {
-    "name": "Drops of God",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt6867482"
-   },
-   {
     "name": "Where's Wanda?",
     "category": "Séries",
     "url": "stremio:///detail/series/tt29011445"
@@ -202,6 +202,11 @@
     "name": "Servant",
     "category": "Séries",
     "url": "stremio:///detail/series/tt8068860"
+   },
+   {
+    "name": "Murderbot",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt30444310"
    },
    {
     "name": "Your Friends & Neighbors",
@@ -249,11 +254,6 @@
     "url": "stremio:///detail/series/tt13366604"
    },
    {
-    "name": "Murderbot",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt30444310"
-   },
-   {
     "name": "The Essex Serpent",
     "category": "Séries",
     "url": "stremio:///detail/series/tt12976224"
@@ -279,14 +279,14 @@
     "url": "stremio:///detail/series/tt15469618"
    },
    {
-    "name": "Me",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt32607270"
-   },
-   {
     "name": "The Completely Made-Up Adventures of Dick Turpin",
     "category": "Séries",
     "url": "stremio:///detail/series/tt19516036"
+   },
+   {
+    "name": "Me",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt32607270"
    },
    {
     "name": "Palm Royale",
@@ -297,6 +297,11 @@
     "name": "Shining Girls",
     "category": "Séries",
     "url": "stremio:///detail/series/tt2953250"
+   },
+   {
+    "name": "Drops of God",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt6867482"
    },
    {
     "name": "Pachinko",
@@ -507,11 +512,6 @@
     "name": "Calls",
     "category": "Séries",
     "url": "stremio:///detail/series/tt9327706"
-   },
-   {
-    "name": "City on Fire",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt14961770"
    }
   ]
  }

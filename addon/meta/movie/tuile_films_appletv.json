@@ -24,11 +24,6 @@
     "url": "stremio:///detail/movie/tt0059026"
    },
    {
-    "name": "E.T. the Extra-Terrestrial",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0083866"
-   },
-   {
     "name": "Mayday",
     "category": "Films",
     "url": "stremio:///detail/movie/tt28014327"
@@ -39,24 +34,9 @@
     "url": "stremio:///detail/movie/tt6262770"
    },
    {
-    "name": "Eternity",
+    "name": "E.T. the Extra-Terrestrial",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt24950660"
-   },
-   {
-    "name": "Way of the Warrior Kid",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt32213169"
-   },
-   {
-    "name": "The Martian",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt3659388"
-   },
-   {
-    "name": "The Notebook",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0332280"
+    "url": "stremio:///detail/movie/tt0083866"
    },
    {
     "name": "Inception",
@@ -64,14 +44,24 @@
     "url": "stremio:///detail/movie/tt1375666"
    },
    {
-    "name": "The Social Network",
+    "name": "The Martian",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt1285016"
+    "url": "stremio:///detail/movie/tt3659388"
    },
    {
-    "name": "Spider-Man: Far from Home",
+    "name": "The Proposal",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt6320628"
+    "url": "stremio:///detail/movie/tt1041829"
+   },
+   {
+    "name": "Way of the Warrior Kid",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt32213169"
+   },
+   {
+    "name": "The Notebook",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0332280"
    },
    {
     "name": "F1: The Movie",
@@ -79,9 +69,34 @@
     "url": "stremio:///detail/movie/tt16311594"
    },
    {
+    "name": "Eternity",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt24950660"
+   },
+   {
+    "name": "Fountain of Youth",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt27075958"
+   },
+   {
+    "name": "Jaws",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0073195"
+   },
+   {
+    "name": "The Social Network",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1285016"
+   },
+   {
     "name": "Greyhound",
     "category": "Films",
     "url": "stremio:///detail/movie/tt6048922"
+   },
+   {
+    "name": "Spider-Man: Far from Home",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt6320628"
    },
    {
     "name": "Ford v Ferrari",
@@ -99,24 +114,14 @@
     "url": "stremio:///detail/movie/tt15095848"
    },
    {
-    "name": "Spider-Man: Homecoming",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt2250912"
-   },
-   {
-    "name": "Godzilla",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0831387"
-   },
-   {
     "name": "Bread & Roses",
     "category": "Films",
     "url": "stremio:///detail/movie/tt27599265"
    },
    {
-    "name": "The Proposal",
+    "name": "Godzilla",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt1041829"
+    "url": "stremio:///detail/movie/tt0831387"
    },
    {
     "name": "The Banker",
@@ -139,6 +144,11 @@
     "url": "stremio:///detail/movie/tt14257582"
    },
    {
+    "name": "Spider-Man: Homecoming",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt2250912"
+   },
+   {
     "name": "Killers of the Flower Moon",
     "category": "Films",
     "url": "stremio:///detail/movie/tt5537002"
@@ -154,19 +164,9 @@
     "url": "stremio:///detail/movie/tt0454921"
    },
    {
-    "name": "Jaws",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0073195"
-   },
-   {
     "name": "The Last First: Winter K2",
     "category": "Films",
     "url": "stremio:///detail/movie/tt39150288"
-   },
-   {
-    "name": "Fountain of Youth",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt27075958"
    },
    {
     "name": "Matchbox",
@@ -199,14 +199,14 @@
     "url": "stremio:///detail/movie/tt0068359"
    },
    {
-    "name": "Napoleon",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt13287846"
-   },
-   {
     "name": "Propeller One-Way Night Coach",
     "category": "Films",
     "url": "stremio:///detail/movie/tt41367695"
+   },
+   {
+    "name": "Napoleon",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt13287846"
    },
    {
     "name": "Ghosted",
@@ -274,6 +274,11 @@
     "url": "stremio:///detail/movie/tt27558577"
    },
    {
+    "name": "The Dink",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt33499146"
+   },
+   {
     "name": "Outcome",
     "category": "Films",
     "url": "stremio:///detail/movie/tt23724682"
@@ -289,14 +294,14 @@
     "url": "stremio:///detail/movie/tt13622130"
    },
    {
-    "name": "CODA",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt10366460"
-   },
-   {
     "name": "Causeway",
     "category": "Films",
     "url": "stremio:///detail/movie/tt10192406"
+   },
+   {
+    "name": "CODA",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt10366460"
    },
    {
     "name": "The Year Earth Changed",
@@ -507,11 +512,6 @@
     "name": "Blitz",
     "category": "Films",
     "url": "stremio:///detail/movie/tt15939198"
-   },
-   {
-    "name": "Snoopy Presents: Welcome Home, Franklin",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt30841644"
    }
   ]
  }

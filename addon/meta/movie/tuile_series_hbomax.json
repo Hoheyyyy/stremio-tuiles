@@ -24,6 +24,11 @@
     "url": "stremio:///detail/series/tt7671070"
    },
    {
+    "name": "The Tower",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt14364876"
+   },
+   {
     "name": "Succession",
     "category": "Séries",
     "url": "stremio:///detail/series/tt7660850"
@@ -72,11 +77,6 @@
     "name": "Game of Thrones",
     "category": "Séries",
     "url": "stremio:///detail/series/tt0944947"
-   },
-   {
-    "name": "The Tower",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt14364876"
    },
    {
     "name": "Friends",
@@ -189,6 +189,11 @@
     "url": "stremio:///detail/series/tt3581920"
    },
    {
+    "name": "Todos mienten",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt13195218"
+   },
+   {
     "name": "The Middle",
     "category": "Séries",
     "url": "stremio:///detail/series/tt1442464"
@@ -214,16 +219,6 @@
     "url": "stremio:///detail/series/tt8550800"
    },
    {
-    "name": "The Comeback",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0434672"
-   },
-   {
-    "name": "Todos mienten",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt13195218"
-   },
-   {
     "name": "Barry",
     "category": "Séries",
     "url": "stremio:///detail/series/tt5348176"
@@ -232,11 +227,6 @@
     "name": "Spy/Master",
     "category": "Séries",
     "url": "stremio:///detail/series/tt22325698"
-   },
-   {
-    "name": "Peppa Pig",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0426769"
    },
    {
     "name": "Motherland",
@@ -289,6 +279,11 @@
     "url": "stremio:///detail/series/tt0159206"
    },
    {
+    "name": "Somebody Somewhere",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt12759100"
+   },
+   {
     "name": "The Fall",
     "category": "Séries",
     "url": "stremio:///detail/series/tt2294189"
@@ -309,14 +304,19 @@
     "url": "stremio:///detail/series/tt13146488"
    },
    {
-    "name": "Veep",
+    "name": "García!",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt1759761"
+    "url": "stremio:///detail/series/tt14599306"
    },
    {
     "name": "Two and a Half Men",
     "category": "Séries",
     "url": "stremio:///detail/series/tt0369179"
+   },
+   {
+    "name": "Gossip Girl",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0397442"
    },
    {
     "name": "The Originals",
@@ -329,19 +329,14 @@
     "url": "stremio:///detail/series/tt3718778"
    },
    {
+    "name": "Peppa Pig",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0426769"
+   },
+   {
     "name": "The Little Drummer Girl",
     "category": "Séries",
     "url": "stremio:///detail/series/tt7598448"
-   },
-   {
-    "name": "García!",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt14599306"
-   },
-   {
-    "name": "Somebody Somewhere",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt12759100"
    },
    {
     "name": "The Night Of",
@@ -357,6 +352,11 @@
     "name": "Olive Kitteridge",
     "category": "Séries",
     "url": "stremio:///detail/series/tt3012698"
+   },
+   {
+    "name": "Legacies",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt8103070"
    },
    {
     "name": "I May Destroy You",
@@ -379,6 +379,11 @@
     "url": "stremio:///detail/series/tt8681148"
    },
    {
+    "name": "The Undoing",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt8134470"
+   },
+   {
     "name": "The Staircase",
     "category": "Séries",
     "url": "stremio:///detail/series/tt11324406"
@@ -399,14 +404,19 @@
     "url": "stremio:///detail/series/tt0264235"
    },
    {
-    "name": "The Undoing",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt8134470"
-   },
-   {
     "name": "The Fresh Prince of Bel-Air",
     "category": "Séries",
     "url": "stremio:///detail/series/tt0098800"
+   },
+   {
+    "name": "Superman & Lois",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt11192306"
+   },
+   {
+    "name": "Insecure",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt5024912"
    },
    {
     "name": "Sherlock",
@@ -414,14 +424,29 @@
     "url": "stremio:///detail/series/tt1475582"
    },
    {
-    "name": "The Killing",
+    "name": "Thomas & Friends",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0826760"
+    "url": "stremio:///detail/series/tt0086815"
    },
    {
     "name": "Bookie",
     "category": "Séries",
     "url": "stremio:///detail/series/tt22485826"
+   },
+   {
+    "name": "The O.C.",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0362359"
+   },
+   {
+    "name": "The Flight Attendant",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt7569576"
+   },
+   {
+    "name": "Veep",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt1759761"
    },
    {
     "name": "Teen Titans Go!",
@@ -439,19 +464,14 @@
     "url": "stremio:///detail/series/tt3061046"
    },
    {
-    "name": "Legacies",
+    "name": "Love Has Won: The Cult of Mother God",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt8103070"
+    "url": "stremio:///detail/series/tt14832124"
    },
    {
     "name": "Smiling Friends",
     "category": "Séries",
     "url": "stremio:///detail/series/tt12074628"
-   },
-   {
-    "name": "The O.C.",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0362359"
    },
    {
     "name": "The Tourist",
@@ -462,6 +482,11 @@
     "name": "Perry Mason",
     "category": "Séries",
     "url": "stremio:///detail/series/tt2077823"
+   },
+   {
+    "name": "The Jinx: The Life and Deaths of Robert Durst",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt4299972"
    },
    {
     "name": "Treme",
@@ -479,39 +504,14 @@
     "url": "stremio:///detail/series/tt8543208"
    },
    {
-    "name": "Thomas & Friends",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0086815"
-   },
-   {
-    "name": "The Amazing World of Gumball",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt1942683"
-   },
-   {
-    "name": "The Jinx: The Life and Deaths of Robert Durst",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt4299972"
-   },
-   {
-    "name": "Ballers",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt2891574"
-   },
-   {
     "name": "Selena + Chef",
     "category": "Séries",
     "url": "stremio:///detail/series/tt12564744"
    },
    {
-    "name": "The Cleaning Lady",
+    "name": "The Amazing World of Gumball",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt11188682"
-   },
-   {
-    "name": "Full Circle",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt15303234"
+    "url": "stremio:///detail/series/tt1942683"
    }
   ]
  }

@@ -24,11 +24,6 @@
     "url": "stremio:///detail/movie/tt33764258"
    },
    {
-    "name": "Archangel",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt38686316"
-   },
-   {
     "name": "National Lampoon's Christmas Vacation",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0097958"
@@ -52,11 +47,6 @@
     "name": "Spider-Man: Brand New Day",
     "category": "Films",
     "url": "stremio:///detail/movie/tt22084616"
-   },
-   {
-    "name": "Home Alone 2: Lost in New York",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0104431"
    },
    {
     "name": "The Hunger Games: Sunrise on the Reaping",
@@ -184,6 +174,11 @@
     "url": "stremio:///detail/movie/tt0295297"
    },
    {
+    "name": "Focker-In-Law",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt34966140"
+   },
+   {
     "name": "Backrooms",
     "category": "Films",
     "url": "stremio:///detail/movie/tt26657236"
@@ -239,19 +234,9 @@
     "url": "stremio:///detail/movie/tt37304295"
    },
    {
-    "name": "Hershey",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt17055444"
-   },
-   {
     "name": "Insidious: Out of the Further",
     "category": "Films",
     "url": "stremio:///detail/movie/tt32393988"
-   },
-   {
-    "name": "Runner",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt31349844"
    },
    {
     "name": "Drummer Boy",
@@ -264,9 +249,9 @@
     "url": "stremio:///detail/movie/tt0848228"
    },
    {
-    "name": "Shelter",
+    "name": "The Godfather",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt32357218"
+    "url": "stremio:///detail/movie/tt0068646"
    },
    {
     "name": "Sense and Sensibility",
@@ -277,11 +262,6 @@
     "name": "The Hunger Games",
     "category": "Films",
     "url": "stremio:///detail/movie/tt1392170"
-   },
-   {
-    "name": "Mission: Impossible - The Final Reckoning",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt9603208"
    },
    {
     "name": "How to Rob a Bank",
@@ -299,19 +279,9 @@
     "url": "stremio:///detail/movie/tt34379051"
    },
    {
-    "name": "Pressure",
+    "name": "Runner",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt32547691"
-   },
-   {
-    "name": "Batman Knightfall Part 2: Knightquest",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt38807532"
-   },
-   {
-    "name": "The Godfather",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0068646"
+    "url": "stremio:///detail/movie/tt31349844"
    },
    {
     "name": "Whalefall",
@@ -329,14 +299,9 @@
     "url": "stremio:///detail/movie/tt37853455"
    },
    {
-    "name": "Possible Love",
+    "name": "Mission: Impossible - The Final Reckoning",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt37803364"
-   },
-   {
-    "name": "Tony",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt33095251"
+    "url": "stremio:///detail/movie/tt9603208"
    },
    {
     "name": "The Invisible Guest",
@@ -369,9 +334,24 @@
     "url": "stremio:///detail/movie/tt19499670"
    },
    {
+    "name": "Tony",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt33095251"
+   },
+   {
+    "name": "Pressure",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt32547691"
+   },
+   {
     "name": "Thor: Love and Thunder",
     "category": "Films",
     "url": "stremio:///detail/movie/tt10648342"
+   },
+   {
+    "name": "The Cat in the Hat",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt2321555"
    },
    {
     "name": "Oppenheimer",
@@ -384,19 +364,14 @@
     "url": "stremio:///detail/movie/tt33296751"
    },
    {
+    "name": "Possible Love",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt37803364"
+   },
+   {
     "name": "Avengers: Age of Ultron",
     "category": "Films",
     "url": "stremio:///detail/movie/tt2395427"
-   },
-   {
-    "name": "The Social Reckoning",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt37510326"
-   },
-   {
-    "name": "Pride & Prejudice",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0414387"
    },
    {
     "name": "Sinners",
@@ -404,14 +379,19 @@
     "url": "stremio:///detail/movie/tt31193180"
    },
    {
-    "name": "The Lord of the Rings: The Return of the King",
+    "name": "Pride & Prejudice",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt0167260"
+    "url": "stremio:///detail/movie/tt0414387"
    },
    {
     "name": "The Whisper Man",
     "category": "Films",
     "url": "stremio:///detail/movie/tt11561116"
+   },
+   {
+    "name": "The Lord of the Rings: The Return of the King",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0167260"
    },
    {
     "name": "Doctor Strange in the Multiverse of Madness",
@@ -424,19 +404,9 @@
     "url": "stremio:///detail/movie/tt10954600"
    },
    {
-    "name": "Batman: Knightfall - Part 1: Knightfall",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt32333324"
-   },
-   {
     "name": "All of a Sudden",
     "category": "Films",
     "url": "stremio:///detail/movie/tt36834996"
-   },
-   {
-    "name": "Captain America: The First Avenger",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0458339"
    },
    {
     "name": "Pulp Fiction",
@@ -469,9 +439,9 @@
     "url": "stremio:///detail/movie/tt27681354"
    },
    {
-    "name": "The Hunchback, Soul of Paris",
+    "name": "The Social Reckoning",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt37267166"
+    "url": "stremio:///detail/movie/tt37510326"
    },
    {
     "name": "Superman",
@@ -512,6 +482,36 @@
     "name": "Schindler's List",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0108052"
+   },
+   {
+    "name": "Incendies",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1255953"
+   },
+   {
+    "name": "Eternals",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt9032400"
+   },
+   {
+    "name": "The Uprising",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt36983905"
+   },
+   {
+    "name": "Buddy",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt37281055"
+   },
+   {
+    "name": "The Family Man",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0218967"
+   },
+   {
+    "name": "Wake Up Dead Man",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt14364480"
    }
   ]
  }

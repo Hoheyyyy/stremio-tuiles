@@ -29,11 +29,6 @@
     "url": "stremio:///detail/series/tt31938062"
    },
    {
-    "name": "The Hunting Wives",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt31038430"
-   },
-   {
     "name": "Yellowjackets",
     "category": "Séries",
     "url": "stremio:///detail/series/tt11041332"
@@ -44,19 +39,19 @@
     "url": "stremio:///detail/series/tt0131190"
    },
    {
-    "name": "Meurtres à...",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt4571004"
-   },
-   {
-    "name": "Blue Lights",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt14466018"
-   },
-   {
     "name": "The White Lotus",
     "category": "Séries",
     "url": "stremio:///detail/series/tt13406094"
+   },
+   {
+    "name": "Severance",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt11280740"
+   },
+   {
+    "name": "Meurtres à...",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt4571004"
    },
    {
     "name": "Lord of the Flies",
@@ -69,9 +64,9 @@
     "url": "stremio:///detail/series/tt23541316"
    },
    {
-    "name": "Time",
+    "name": "Snowpiercer",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt13138834"
+    "url": "stremio:///detail/series/tt6156584"
    },
    {
     "name": "The Head",
@@ -79,24 +74,9 @@
     "url": "stremio:///detail/series/tt8290362"
    },
    {
-    "name": "Empathie",
+    "name": "Time",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt32827662"
-   },
-   {
-    "name": "Gomorrah",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt2049116"
-   },
-   {
-    "name": "Snowpiercer",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt6156584"
-   },
-   {
-    "name": "The Chosen",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt5622316"
+    "url": "stremio:///detail/series/tt13138834"
    },
    {
     "name": "Paris Has Fallen",
@@ -104,14 +84,29 @@
     "url": "stremio:///detail/series/tt33184638"
    },
    {
-    "name": "The Killing",
+    "name": "Empathie",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt1637727"
+    "url": "stremio:///detail/series/tt32827662"
+   },
+   {
+    "name": "The Mysterious Cities of Gold",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0122356"
    },
    {
     "name": "The Twelve",
     "category": "Séries",
     "url": "stremio:///detail/series/tt7605396"
+   },
+   {
+    "name": "Gomorrah",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt2049116"
+   },
+   {
+    "name": "The Killing",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt1637727"
    },
    {
     "name": "This City Is Ours: A Crime Family Saga",
@@ -124,29 +119,9 @@
     "url": "stremio:///detail/series/tt11389652"
    },
    {
-    "name": "The Mysterious Cities of Gold",
+    "name": "The Bureau",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0122356"
-   },
-   {
-    "name": "The Agency",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt26656917"
-   },
-   {
-    "name": "Hippocrate",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0457242"
-   },
-   {
-    "name": "Severance",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt11280740"
-   },
-   {
-    "name": "Shetland",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt2396135"
+    "url": "stremio:///detail/series/tt4063800"
    },
    {
     "name": "Le Monde magique de Jérôme Commandeur",
@@ -159,9 +134,24 @@
     "url": "stremio:///detail/series/tt34273502"
    },
    {
+    "name": "Interns",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt9350920"
+   },
+   {
     "name": "Vernon Subutex",
     "category": "Séries",
     "url": "stremio:///detail/series/tt9844334"
+   },
+   {
+    "name": "Midsomer Murders",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0118401"
+   },
+   {
+    "name": "The Agency",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt26656917"
    },
    {
     "name": "Saturday Night Live",
@@ -169,24 +159,14 @@
     "url": "stremio:///detail/series/tt0072562"
    },
    {
-    "name": "The Torch, the Adventurers of Chupacabra",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt20723358"
-   },
-   {
-    "name": "The Bureau",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt4063800"
-   },
-   {
     "name": "My Brilliant Friend",
     "category": "Séries",
     "url": "stremio:///detail/series/tt7278862"
    },
    {
-    "name": "The Madison",
+    "name": "Gomorrah: The Origins",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt33204276"
+    "url": "stremio:///detail/series/tt38876090"
    },
    {
     "name": "The Little Murders of Agatha Christie",
@@ -199,19 +179,19 @@
     "url": "stremio:///detail/series/tt10383046"
    },
    {
-    "name": "Gomorrah: The Origins",
+    "name": "Black Snow",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt38876090"
+    "url": "stremio:///detail/series/tt21263178"
    },
    {
-    "name": "ZeroZeroZero",
+    "name": "The Madison",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt8332438"
+    "url": "stremio:///detail/series/tt33204276"
    },
    {
-    "name": "Snake Killer",
+    "name": "The Chosen",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt38044662"
+    "url": "stremio:///detail/series/tt5622316"
    },
    {
     "name": "Terminal",
@@ -219,19 +199,24 @@
     "url": "stremio:///detail/series/tt31712029"
    },
    {
-    "name": "Maison close",
+    "name": "ZeroZeroZero",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt1521186"
-   },
-   {
-    "name": "Murdoch Mysteries",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt1091909"
+    "url": "stremio:///detail/series/tt8332438"
    },
    {
     "name": "Rogue Heroes",
     "category": "Séries",
     "url": "stremio:///detail/series/tt10405370"
+   },
+   {
+    "name": "Wisting",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt7875794"
+   },
+   {
+    "name": "Maison close",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt1521186"
    },
    {
     "name": "Platane",
@@ -244,9 +229,9 @@
     "url": "stremio:///detail/series/tt0920489"
    },
    {
-    "name": "Black Snow",
+    "name": "La Flamme",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt21263178"
+    "url": "stremio:///detail/series/tt13286778"
    },
    {
     "name": "The Collapse",
@@ -254,19 +239,14 @@
     "url": "stremio:///detail/series/tt11248266"
    },
    {
+    "name": "Versailles",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt3830558"
+   },
+   {
     "name": "The Miniature Wife",
     "category": "Séries",
     "url": "stremio:///detail/series/tt31909098"
-   },
-   {
-    "name": "Shambles",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt22503236"
-   },
-   {
-    "name": "24",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0285331"
    },
    {
     "name": "Dope Girls",
@@ -274,14 +254,14 @@
     "url": "stremio:///detail/series/tt27191732"
    },
    {
-    "name": "Versailles",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt3830558"
-   },
-   {
     "name": "Guyane",
     "category": "Séries",
     "url": "stremio:///detail/series/tt8334650"
+   },
+   {
+    "name": "Murdoch Mysteries",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt1091909"
    },
    {
     "name": "Bosch",
@@ -289,9 +269,9 @@
     "url": "stremio:///detail/series/tt3502248"
    },
    {
-    "name": "Bookish",
+    "name": "Blue Lights",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt32066226"
+    "url": "stremio:///detail/series/tt14466018"
    },
    {
     "name": "Burn Notice",
@@ -299,9 +279,9 @@
     "url": "stremio:///detail/series/tt0810788"
    },
    {
-    "name": "The Young Pope",
+    "name": "The Responder",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt3655448"
+    "url": "stremio:///detail/series/tt11899030"
    },
    {
     "name": "Baron noir",
@@ -309,9 +289,9 @@
     "url": "stremio:///detail/series/tt4835480"
    },
    {
-    "name": "The Responder",
+    "name": "The Young Pope",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt11899030"
+    "url": "stremio:///detail/series/tt3655448"
    },
    {
     "name": "Mary & George",
@@ -319,19 +299,9 @@
     "url": "stremio:///detail/series/tt26246248"
    },
    {
-    "name": "Paris Police 1900",
+    "name": "The Torch, the Adventurers of Chupacabra",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt10840070"
-   },
-   {
-    "name": "King & Conqueror",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt30221531"
-   },
-   {
-    "name": "The Eclipse",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt33246338"
+    "url": "stremio:///detail/series/tt20723358"
    },
    {
     "name": "DNA",
@@ -339,9 +309,9 @@
     "url": "stremio:///detail/series/tt9472282"
    },
    {
-    "name": "War of the Worlds",
+    "name": "Paris Police 1900",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt9686194"
+    "url": "stremio:///detail/series/tt10840070"
    },
    {
     "name": "Disparition inquiétante",
@@ -354,9 +324,24 @@
     "url": "stremio:///detail/series/tt6180392"
    },
    {
-    "name": "SOKO Linz",
+    "name": "The Eclipse",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt17544192"
+    "url": "stremio:///detail/series/tt33246338"
+   },
+   {
+    "name": "War of the Worlds",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt9686194"
+   },
+   {
+    "name": "What We Do in the Shadows",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt7908628"
+   },
+   {
+    "name": "King & Conqueror",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt30221531"
    },
    {
     "name": "Borgia",
@@ -364,19 +349,9 @@
     "url": "stremio:///detail/series/tt1736341"
    },
    {
-    "name": "La Flamme",
+    "name": "SOKO Linz",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt13286778"
-   },
-   {
-    "name": "Conflict",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt27579939"
-   },
-   {
-    "name": "Vera",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt1693592"
+    "url": "stremio:///detail/series/tt17544192"
    },
    {
     "name": "Tinkas juleeventyr",
@@ -384,9 +359,14 @@
     "url": "stremio:///detail/series/tt6060746"
    },
    {
-    "name": "Such Brave Girls",
+    "name": "Vera",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt18974452"
+    "url": "stremio:///detail/series/tt1693592"
+   },
+   {
+    "name": "Conflict",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt27579939"
    },
    {
     "name": "Lost Media",
@@ -394,9 +374,14 @@
     "url": "stremio:///detail/series/tt38225248"
    },
    {
-    "name": "Passenger",
+    "name": "Fireman Sam",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt18827746"
+    "url": "stremio:///detail/series/tt0329829"
+   },
+   {
+    "name": "The Hunting Wives",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt31038430"
    },
    {
     "name": "Grantchester",
@@ -404,9 +389,14 @@
     "url": "stremio:///detail/series/tt3747572"
    },
    {
-    "name": "This Is Not a Murder Mystery",
+    "name": "Such Brave Girls",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt16528504"
+    "url": "stremio:///detail/series/tt18974452"
+   },
+   {
+    "name": "Passenger",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt18827746"
    },
    {
     "name": "Foyle's War",
@@ -419,19 +409,19 @@
     "url": "stremio:///detail/series/tt31438355"
    },
    {
+    "name": "This Is Not a Murder Mystery",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt16528504"
+   },
+   {
     "name": "Murder in Sweden",
     "category": "Séries",
     "url": "stremio:///detail/series/tt1129398"
    },
    {
-    "name": "Midsomer Murders",
+    "name": "Unforgotten",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0118401"
-   },
-   {
-    "name": "Homicide: Life on the Street",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0106028"
+    "url": "stremio:///detail/series/tt4192812"
    },
    {
     "name": "Pitch",
@@ -449,9 +439,9 @@
     "url": "stremio:///detail/series/tt0173581"
    },
    {
-    "name": "What We Do in the Shadows",
+    "name": "Homicide: Life on the Street",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt7908628"
+    "url": "stremio:///detail/series/tt0106028"
    },
    {
     "name": "The Game",
@@ -459,14 +449,14 @@
     "url": "stremio:///detail/series/tt35822329"
    },
    {
-    "name": "The Tower",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt14364876"
-   },
-   {
     "name": "Calls",
     "category": "Séries",
     "url": "stremio:///detail/series/tt7702924"
+   },
+   {
+    "name": "The Tower",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt14364876"
    },
    {
     "name": "Les Sentinelles",
@@ -474,24 +464,19 @@
     "url": "stremio:///detail/series/tt10094546"
    },
    {
-    "name": "Wisting",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt7875794"
-   },
-   {
     "name": "Trigger Point",
     "category": "Séries",
     "url": "stremio:///detail/series/tt11958610"
    },
    {
+    "name": "Hello Kitty: Super Style!",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt15771940"
+   },
+   {
     "name": "Masha and the Bear",
     "category": "Séries",
     "url": "stremio:///detail/series/tt1884856"
-   },
-   {
-    "name": "Serial Lover",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt21046402"
    },
    {
     "name": "Miss Fisher's Murder Mysteries",
@@ -502,6 +487,21 @@
     "name": "Endeavour",
     "category": "Séries",
     "url": "stremio:///detail/series/tt2701582"
+   },
+   {
+    "name": "Serial Lover",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt21046402"
+   },
+   {
+    "name": "Something to Hide",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt13190868"
+   },
+   {
+    "name": "La novia gitana",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt13377972"
    }
   ]
  }

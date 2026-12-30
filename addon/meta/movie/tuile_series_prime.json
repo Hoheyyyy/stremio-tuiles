@@ -134,6 +134,11 @@
     "url": "stremio:///detail/series/tt11540908"
    },
    {
+    "name": "Mr. Bean",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0096657"
+   },
+   {
     "name": "Beast Games",
     "category": "Séries",
     "url": "stremio:///detail/series/tt31812476"
@@ -182,11 +187,6 @@
     "name": "Dwight in Shining Armor",
     "category": "Séries",
     "url": "stremio:///detail/series/tt8690580"
-   },
-   {
-    "name": "Mr. Bean",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0096657"
    },
    {
     "name": "Gilmore Girls",
@@ -244,6 +244,11 @@
     "url": "stremio:///detail/series/tt4955642"
    },
    {
+    "name": "Impossible Peace",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt9394532"
+   },
+   {
     "name": "The Boys",
     "category": "Séries",
     "url": "stremio:///detail/series/tt1190634"
@@ -274,6 +279,11 @@
     "url": "stremio:///detail/series/tt21444192"
    },
    {
+    "name": "Manhattan",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt3231564"
+   },
+   {
     "name": "Alone",
     "category": "Séries",
     "url": "stremio:///detail/series/tt4803766"
@@ -294,19 +304,9 @@
     "url": "stremio:///detail/series/tt0071042"
    },
    {
-    "name": "Limetown",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt9103772"
-   },
-   {
     "name": "PAW Patrol",
     "category": "Séries",
     "url": "stremio:///detail/series/tt3121722"
-   },
-   {
-    "name": "Manhattan",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt3231564"
    },
    {
     "name": "Frasier",
@@ -324,9 +324,19 @@
     "url": "stremio:///detail/series/tt26545971"
    },
    {
+    "name": "I've Got a Secret",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0044270"
+   },
+   {
     "name": "House",
     "category": "Séries",
     "url": "stremio:///detail/series/tt0412142"
+   },
+   {
+    "name": "Ray Donovan",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt2249007"
    },
    {
     "name": "Wild Cards",
@@ -337,6 +347,11 @@
     "name": "Upload",
     "category": "Séries",
     "url": "stremio:///detail/series/tt7826376"
+   },
+   {
+    "name": "Limetown",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt9103772"
    },
    {
     "name": "Jujutsu Kaisen",
@@ -367,11 +382,6 @@
     "name": "The Odyssey",
     "category": "Séries",
     "url": "stremio:///detail/series/tt0118414"
-   },
-   {
-    "name": "Impossible Peace",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt9394532"
    },
    {
     "name": "Fleabag",
@@ -419,6 +429,11 @@
     "url": "stremio:///detail/series/tt0115167"
    },
    {
+    "name": "The Doctor Blake Mysteries",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt2375720"
+   },
+   {
     "name": "The Middle",
     "category": "Séries",
     "url": "stremio:///detail/series/tt1442464"
@@ -429,9 +444,9 @@
     "url": "stremio:///detail/series/tt6156584"
    },
    {
-    "name": "The Originals",
+    "name": "MI-5",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt2632424"
+    "url": "stremio:///detail/series/tt0160904"
    },
    {
     "name": "Desperate Housewives",
@@ -484,29 +499,14 @@
     "url": "stremio:///detail/series/tt8599532"
    },
    {
-    "name": "Ray Donovan",
+    "name": "The Bob Newhart Show",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt2249007"
-   },
-   {
-    "name": "Naruto",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0409591"
+    "url": "stremio:///detail/series/tt0068049"
    },
    {
     "name": "Stargate SG-1",
     "category": "Séries",
     "url": "stremio:///detail/series/tt0118480"
-   },
-   {
-    "name": "When Calls the Heart",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt2874692"
-   },
-   {
-    "name": "Interview with the Vampire",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt3960394"
    }
   ]
  }
