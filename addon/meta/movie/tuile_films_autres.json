@@ -64,6 +64,11 @@
     "url": "stremio:///detail/movie/tt0085334"
    },
    {
+    "name": "'Tis So Sweet",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt38884617"
+   },
+   {
     "name": "Unforgiven",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0105695"
@@ -147,6 +152,11 @@
     "name": "Gran Torino",
     "category": "Films",
     "url": "stremio:///detail/movie/tt1205489"
+   },
+   {
+    "name": "The Shawshank Redemption",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0111161"
    },
    {
     "name": "Avengers: Infinity War",
@@ -259,9 +269,19 @@
     "url": "stremio:///detail/movie/tt13609648"
    },
    {
+    "name": "Jumanji",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0113497"
+   },
+   {
     "name": "The Hunger Games",
     "category": "Films",
     "url": "stremio:///detail/movie/tt1392170"
+   },
+   {
+    "name": "The Dark Knight",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0468569"
    },
    {
     "name": "How to Rob a Bank",
@@ -272,6 +292,16 @@
     "name": "Prisoners",
     "category": "Films",
     "url": "stremio:///detail/movie/tt1392214"
+   },
+   {
+    "name": "Hook",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0102057"
+   },
+   {
+    "name": "The Lighthouse",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt7984734"
    },
    {
     "name": "By Any Means",
@@ -289,11 +319,6 @@
     "url": "stremio:///detail/movie/tt28535715"
    },
    {
-    "name": "Iron Man",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0371746"
-   },
-   {
     "name": "One Night Only",
     "category": "Films",
     "url": "stremio:///detail/movie/tt37853455"
@@ -304,11 +329,6 @@
     "url": "stremio:///detail/movie/tt9603208"
    },
    {
-    "name": "The Invisible Guest",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt4857264"
-   },
-   {
     "name": "A Christmas Carol",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0087056"
@@ -317,11 +337,6 @@
     "name": "Teenage Sex and Death at Camp Miasma",
     "category": "Films",
     "url": "stremio:///detail/movie/tt35298123"
-   },
-   {
-    "name": "Your Mother Your Mother Your Mother",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt35856037"
    },
    {
     "name": "Superman",
@@ -354,19 +369,14 @@
     "url": "stremio:///detail/movie/tt2321555"
    },
    {
-    "name": "Oppenheimer",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt15398776"
-   },
-   {
     "name": "Tuner",
     "category": "Films",
     "url": "stremio:///detail/movie/tt33296751"
    },
    {
-    "name": "Possible Love",
+    "name": "Oppenheimer",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt37803364"
+    "url": "stremio:///detail/movie/tt15398776"
    },
    {
     "name": "Avengers: Age of Ultron",
@@ -384,24 +394,24 @@
     "url": "stremio:///detail/movie/tt0414387"
    },
    {
-    "name": "The Whisper Man",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt11561116"
-   },
-   {
     "name": "The Lord of the Rings: The Return of the King",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0167260"
    },
    {
-    "name": "Doctor Strange in the Multiverse of Madness",
+    "name": "The Invisible Guest",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt9419884"
+    "url": "stremio:///detail/movie/tt4857264"
    },
    {
-    "name": "Ant-Man and the Wasp: Quantumania",
+    "name": "Shang-Chi and the Legend of the Ten Rings",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt10954600"
+    "url": "stremio:///detail/movie/tt9376612"
+   },
+   {
+    "name": "Iron Man",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0371746"
    },
    {
     "name": "All of a Sudden",
@@ -429,9 +439,9 @@
     "url": "stremio:///detail/movie/tt0120663"
    },
    {
-    "name": "Fight Club",
+    "name": "Little Women",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt0137523"
+    "url": "stremio:///detail/movie/tt3281548"
    },
    {
     "name": "In the Grey",
@@ -444,19 +454,19 @@
     "url": "stremio:///detail/movie/tt37510326"
    },
    {
-    "name": "Superman",
+    "name": "Fight Club",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt0078346"
+    "url": "stremio:///detail/movie/tt0137523"
    },
    {
-    "name": "Guardians of the Galaxy",
+    "name": "A Fistful of Dollars",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt2015381"
+    "url": "stremio:///detail/movie/tt0058461"
    },
    {
-    "name": "Little Women",
+    "name": "Inglourious Basterds",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt3281548"
+    "url": "stremio:///detail/movie/tt0361748"
    },
    {
     "name": "Victorian Psycho",
@@ -469,6 +479,11 @@
     "url": "stremio:///detail/movie/tt1430607"
    },
    {
+    "name": "Die Hard with a Vengeance",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0112864"
+   },
+   {
     "name": "Ghostbusters: Afterlife",
     "category": "Films",
     "url": "stremio:///detail/movie/tt4513678"
@@ -479,19 +494,9 @@
     "url": "stremio:///detail/movie/tt4481414"
    },
    {
-    "name": "Schindler's List",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0108052"
-   },
-   {
     "name": "Incendies",
     "category": "Films",
     "url": "stremio:///detail/movie/tt1255953"
-   },
-   {
-    "name": "Eternals",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt9032400"
    },
    {
     "name": "The Uprising",
@@ -507,11 +512,6 @@
     "name": "The Family Man",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0218967"
-   },
-   {
-    "name": "Wake Up Dead Man",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt14364480"
    }
   ]
  }

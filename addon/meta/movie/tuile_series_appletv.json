@@ -24,6 +24,11 @@
     "url": "stremio:///detail/series/tt32375763"
    },
    {
+    "name": "Slow Horses",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt5875444"
+   },
+   {
     "name": "Widow's Bay",
     "category": "Séries",
     "url": "stremio:///detail/series/tt33332385"
@@ -34,19 +39,9 @@
     "url": "stremio:///detail/series/tt31710249"
    },
    {
-    "name": "Slow Horses",
+    "name": "Silo",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt5875444"
-   },
-   {
-    "name": "Margo's Got Money Troubles",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt31137273"
-   },
-   {
-    "name": "Tehran",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt10577736"
+    "url": "stremio:///detail/series/tt14688458"
    },
    {
     "name": "Dark Matter",
@@ -54,9 +49,9 @@
     "url": "stremio:///detail/series/tt19231492"
    },
    {
-    "name": "Silo",
+    "name": "Star City",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt14688458"
+    "url": "stremio:///detail/series/tt32140872"
    },
    {
     "name": "Foundation",
@@ -64,19 +59,9 @@
     "url": "stremio:///detail/series/tt0804484"
    },
    {
-    "name": "The Crowded Room",
+    "name": "Margo's Got Money Troubles",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt14417718"
-   },
-   {
-    "name": "Last Seen",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt6037988"
-   },
-   {
-    "name": "Bad Monkey",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt15203646"
+    "url": "stremio:///detail/series/tt31137273"
    },
    {
     "name": "Severance",
@@ -84,14 +69,14 @@
     "url": "stremio:///detail/series/tt11280740"
    },
    {
-    "name": "Hijack",
+    "name": "The Crowded Room",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt19854762"
+    "url": "stremio:///detail/series/tt14417718"
    },
    {
-    "name": "For All Mankind",
+    "name": "Tehran",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt7772588"
+    "url": "stremio:///detail/series/tt10577736"
    },
    {
     "name": "Pluribus",
@@ -99,29 +84,9 @@
     "url": "stremio:///detail/series/tt22202452"
    },
    {
-    "name": "Monarch: Legacy of Monsters",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt17220216"
-   },
-   {
-    "name": "Lucky",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt34866681"
-   },
-   {
-    "name": "The Studio",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt23649128"
-   },
-   {
     "name": "Sugar",
     "category": "Séries",
     "url": "stremio:///detail/series/tt16418808"
-   },
-   {
-    "name": "See",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt7949218"
    },
    {
     "name": "Black Bird",
@@ -139,44 +104,14 @@
     "url": "stremio:///detail/series/tt10982034"
    },
    {
-    "name": "Criminal Record",
+    "name": "Lucky",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt21088136"
+    "url": "stremio:///detail/series/tt34866681"
    },
    {
-    "name": "Down Cemetery Road",
+    "name": "Last Seen",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt32132630"
-   },
-   {
-    "name": "Masters of the Air",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt2640044"
-   },
-   {
-    "name": "Brothers",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt6773088"
-   },
-   {
-    "name": "Star City",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt32140872"
-   },
-   {
-    "name": "Lessons in Chemistry",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt13911628"
-   },
-   {
-    "name": "The Morning Show",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt7203552"
-   },
-   {
-    "name": "Ted Lasso",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt10986410"
+    "url": "stremio:///detail/series/tt6037988"
    },
    {
     "name": "Cape Fear",
@@ -184,29 +119,14 @@
     "url": "stremio:///detail/series/tt34675596"
    },
    {
-    "name": "You Would Do It Too",
+    "name": "Lessons in Chemistry",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt18988142"
+    "url": "stremio:///detail/series/tt13911628"
    },
    {
-    "name": "Where's Wanda?",
+    "name": "Hijack",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt29011445"
-   },
-   {
-    "name": "Presumed Innocent",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt17677860"
-   },
-   {
-    "name": "Servant",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt8068860"
-   },
-   {
-    "name": "Murderbot",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt30444310"
+    "url": "stremio:///detail/series/tt19854762"
    },
    {
     "name": "Your Friends & Neighbors",
@@ -214,14 +134,89 @@
     "url": "stremio:///detail/series/tt30459041"
    },
    {
+    "name": "See",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt7949218"
+   },
+   {
+    "name": "The Last Thing He Told Me",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt13745850"
+   },
+   {
+    "name": "The Studio",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt23649128"
+   },
+   {
+    "name": "For All Mankind",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt7772588"
+   },
+   {
+    "name": "Bad Sisters",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt15469618"
+   },
+   {
+    "name": "The Morning Show",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt7203552"
+   },
+   {
+    "name": "Criminal Record",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt21088136"
+   },
+   {
+    "name": "You Would Do It Too",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt18988142"
+   },
+   {
+    "name": "Shrinking",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt15677150"
+   },
+   {
+    "name": "Brothers",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt6773088"
+   },
+   {
+    "name": "Presumed Innocent",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt17677860"
+   },
+   {
+    "name": "Where's Wanda?",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt29011445"
+   },
+   {
+    "name": "Bad Monkey",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt15203646"
+   },
+   {
+    "name": "Drops of God",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt6867482"
+   },
+   {
+    "name": "Servant",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt8068860"
+   },
+   {
+    "name": "Masters of the Air",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt2640044"
+   },
+   {
     "name": "WeCrashed",
     "category": "Séries",
     "url": "stremio:///detail/series/tt12005128"
-   },
-   {
-    "name": "Schmigadoon!",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt11808942"
    },
    {
     "name": "Acapulco",
@@ -234,9 +229,9 @@
     "url": "stremio:///detail/series/tt20516590"
    },
    {
-    "name": "The Buccaneers",
+    "name": "Down Cemetery Road",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt21108774"
+    "url": "stremio:///detail/series/tt32132630"
    },
    {
     "name": "KPopped",
@@ -244,9 +239,9 @@
     "url": "stremio:///detail/series/tt35670584"
    },
    {
-    "name": "Disclaimer",
+    "name": "The Buccaneers",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt16294384"
+    "url": "stremio:///detail/series/tt21108774"
    },
    {
     "name": "Platonic",
@@ -254,14 +249,9 @@
     "url": "stremio:///detail/series/tt13366604"
    },
    {
-    "name": "The Essex Serpent",
+    "name": "Disclaimer",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt12976224"
-   },
-   {
-    "name": "Awkwafina: The Unlikely Cook",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt38992068"
+    "url": "stremio:///detail/series/tt16294384"
    },
    {
     "name": "For the Love of DILFs",
@@ -269,19 +259,19 @@
     "url": "stremio:///detail/series/tt26674570"
    },
    {
+    "name": "Awkwafina: The Unlikely Cook",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt38992068"
+   },
+   {
+    "name": "Murderbot",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt30444310"
+   },
+   {
     "name": "Invasion",
     "category": "Séries",
     "url": "stremio:///detail/series/tt9737326"
-   },
-   {
-    "name": "Bad Sisters",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt15469618"
-   },
-   {
-    "name": "The Completely Made-Up Adventures of Dick Turpin",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt19516036"
    },
    {
     "name": "Me",
@@ -289,19 +279,24 @@
     "url": "stremio:///detail/series/tt32607270"
    },
    {
+    "name": "The Completely Made-Up Adventures of Dick Turpin",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt19516036"
+   },
+   {
     "name": "Palm Royale",
     "category": "Séries",
     "url": "stremio:///detail/series/tt8888540"
    },
    {
+    "name": "Monarch: Legacy of Monsters",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt17220216"
+   },
+   {
     "name": "Shining Girls",
     "category": "Séries",
     "url": "stremio:///detail/series/tt2953250"
-   },
-   {
-    "name": "Drops of God",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt6867482"
    },
    {
     "name": "Pachinko",
@@ -344,11 +339,6 @@
     "url": "stremio:///detail/series/tt37442772"
    },
    {
-    "name": "The Last Thing He Told Me",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt13745850"
-   },
-   {
     "name": "Mr. Scorsese",
     "category": "Séries",
     "url": "stremio:///detail/series/tt36998986"
@@ -364,14 +354,14 @@
     "url": "stremio:///detail/series/tt0084996"
    },
    {
-    "name": "Roar",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt14161704"
-   },
-   {
     "name": "The Last Frontier",
     "category": "Séries",
     "url": "stremio:///detail/series/tt26862142"
+   },
+   {
+    "name": "Roar",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt14161704"
    },
    {
     "name": "Imperfect Women",
@@ -399,14 +389,14 @@
     "url": "stremio:///detail/series/tt28074401"
    },
    {
-    "name": "Smoke",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt24163532"
-   },
-   {
     "name": "The Wild Ones",
     "category": "Séries",
     "url": "stremio:///detail/series/tt28445343"
+   },
+   {
+    "name": "Smoke",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt24163532"
    },
    {
     "name": "Jane",
@@ -429,14 +419,14 @@
     "url": "stremio:///detail/series/tt14348758"
    },
    {
-    "name": "Long Way Round",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0403778"
-   },
-   {
     "name": "Little America",
     "category": "Séries",
     "url": "stremio:///detail/series/tt8000674"
+   },
+   {
+    "name": "Long Way Round",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0403778"
    },
    {
     "name": "Home",
@@ -464,16 +454,6 @@
     "url": "stremio:///detail/series/tt12762512"
    },
    {
-    "name": "Constellation",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt19395018"
-   },
-   {
-    "name": "The Afterparty",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt12614214"
-   },
-   {
     "name": "Sunny",
     "category": "Séries",
     "url": "stremio:///detail/series/tt18070898"
@@ -484,9 +464,19 @@
     "url": "stremio:///detail/series/tt28445317"
    },
    {
+    "name": "Constellation",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt19395018"
+   },
+   {
     "name": "Hello, Jack! The Kindness Show",
     "category": "Séries",
     "url": "stremio:///detail/series/tt14676680"
+   },
+   {
+    "name": "The Afterparty",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt12614214"
    },
    {
     "name": "Liaison",
@@ -509,9 +499,19 @@
     "url": "stremio:///detail/series/tt6418084"
    },
    {
-    "name": "Calls",
+    "name": "City on Fire",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt9327706"
+    "url": "stremio:///detail/series/tt14961770"
+   },
+   {
+    "name": "Greatness Code",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt12615492"
+   },
+   {
+    "name": "Dope Thief",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt21638826"
    }
   ]
  }

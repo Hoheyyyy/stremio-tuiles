@@ -34,6 +34,11 @@
     "url": "stremio:///detail/series/tt31614143"
    },
    {
+    "name": "The Body",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt8014982"
+   },
+   {
     "name": "Tulsa King",
     "category": "Séries",
     "url": "stremio:///detail/series/tt16358384"
@@ -42,6 +47,11 @@
     "name": "Pride and Prejudice",
     "category": "Séries",
     "url": "stremio:///detail/series/tt36475261"
+   },
+   {
+    "name": "The Hunting Wives",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt31038430"
    },
    {
     "name": "A Knight of the Seven Kingdoms",
@@ -72,6 +82,11 @@
     "name": "Attack on Titan",
     "category": "Séries",
     "url": "stremio:///detail/series/tt2560140"
+   },
+   {
+    "name": "Ted Lasso",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt10986410"
    },
    {
     "name": "Unaccustomed Earth",
@@ -109,24 +124,9 @@
     "url": "stremio:///detail/series/tt10466872"
    },
    {
-    "name": "The Walking Dead",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt1520211"
-   },
-   {
-    "name": "Better Call Saul",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt3032476"
-   },
-   {
     "name": "Death in Paradise",
     "category": "Séries",
     "url": "stremio:///detail/series/tt1888075"
-   },
-   {
-    "name": "Grey's Anatomy",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0413573"
    },
    {
     "name": "Dig",
@@ -169,11 +169,6 @@
     "url": "stremio:///detail/series/tt4786824"
    },
    {
-    "name": "The Terminal List",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt11743610"
-   },
-   {
     "name": "The Good Daughter",
     "category": "Séries",
     "url": "stremio:///detail/series/tt31842126"
@@ -209,11 +204,6 @@
     "url": "stremio:///detail/series/tt37972251"
    },
    {
-    "name": "Wsrod nocnej ciszy",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt38961437"
-   },
-   {
     "name": "Lanterns",
     "category": "Séries",
     "url": "stremio:///detail/series/tt26545992"
@@ -239,14 +229,34 @@
     "url": "stremio:///detail/series/tt36849871"
    },
    {
+    "name": "Sorry for Your Loss",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt8000638"
+   },
+   {
+    "name": "Heated Rivalry",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt35495073"
+   },
+   {
     "name": "Paradise",
     "category": "Séries",
     "url": "stremio:///detail/series/tt27444205"
    },
    {
-    "name": "The Blacklist",
+    "name": "Scrubs",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt2741602"
+    "url": "stremio:///detail/series/tt40197357"
+   },
+   {
+    "name": "Shameless",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt1586680"
+   },
+   {
+    "name": "Wsrod nocnej ciszy",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt38961437"
    },
    {
     "name": "Best Medicine",
@@ -269,6 +279,11 @@
     "url": "stremio:///detail/series/tt10946316"
    },
    {
+    "name": "Ozark",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt5071412"
+   },
+   {
     "name": "Sweetpea",
     "category": "Séries",
     "url": "stremio:///detail/series/tt11218290"
@@ -279,24 +294,19 @@
     "url": "stremio:///detail/series/tt36786185"
    },
    {
-    "name": "Fire Country",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt16098700"
-   },
-   {
     "name": "Vikings",
     "category": "Séries",
     "url": "stremio:///detail/series/tt2306299"
    },
    {
-    "name": "Shrinking",
+    "name": "Fire Country",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt15677150"
+    "url": "stremio:///detail/series/tt16098700"
    },
    {
-    "name": "Maestro",
+    "name": "The Blacklist",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt16447750"
+    "url": "stremio:///detail/series/tt2741602"
    },
    {
     "name": "Honey",
@@ -319,6 +329,11 @@
     "url": "stremio:///detail/series/tt34771210"
    },
    {
+    "name": "Mr. Robot",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt4158110"
+   },
+   {
     "name": "The Americans",
     "category": "Séries",
     "url": "stremio:///detail/series/tt2149175"
@@ -329,9 +344,9 @@
     "url": "stremio:///detail/series/tt0200276"
    },
    {
-    "name": "Outlander",
+    "name": "Sons of Anarchy",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt3006802"
+    "url": "stremio:///detail/series/tt1124373"
    },
    {
     "name": "Chernobyl",
@@ -339,9 +354,9 @@
     "url": "stremio:///detail/series/tt7366338"
    },
    {
-    "name": "CIA",
+    "name": "Outlander",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt35515227"
+    "url": "stremio:///detail/series/tt3006802"
    },
    {
     "name": "Neagley",
@@ -349,14 +364,9 @@
     "url": "stremio:///detail/series/tt33539520"
    },
    {
-    "name": "Heated Rivalry",
+    "name": "Dutton Ranch",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt35495073"
-   },
-   {
-    "name": "Sons of Anarchy",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt1124373"
+    "url": "stremio:///detail/series/tt34991493"
    },
    {
     "name": "Suits",
@@ -364,9 +374,9 @@
     "url": "stremio:///detail/series/tt1632701"
    },
    {
-    "name": "Shetland",
+    "name": "Jujutsu Kaisen",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt2396135"
+    "url": "stremio:///detail/series/tt12343534"
    },
    {
     "name": "Bookish",
@@ -389,19 +399,14 @@
     "url": "stremio:///detail/series/tt26743760"
    },
    {
-    "name": "Dutton Ranch",
+    "name": "Nobody Wants This",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt34991493"
+    "url": "stremio:///detail/series/tt26933824"
    },
    {
     "name": "The Queen's Gambit",
     "category": "Séries",
     "url": "stremio:///detail/series/tt10048342"
-   },
-   {
-    "name": "Mr. Robot",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt4158110"
    },
    {
     "name": "Castle",
@@ -429,11 +434,6 @@
     "url": "stremio:///detail/series/tt43613803"
    },
    {
-    "name": "Ozark",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt5071412"
-   },
-   {
     "name": "Re: Zero - Starting Life in Another World",
     "category": "Séries",
     "url": "stremio:///detail/series/tt5607616"
@@ -459,14 +459,9 @@
     "url": "stremio:///detail/series/tt3281796"
    },
    {
-    "name": "Children of Dune",
+    "name": "SEAL Team",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0287839"
-   },
-   {
-    "name": "WandaVision",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt9140560"
+    "url": "stremio:///detail/series/tt6473344"
    },
    {
     "name": "FBI",
@@ -494,14 +489,19 @@
     "url": "stremio:///detail/series/tt0112130"
    },
    {
+    "name": "Taboo",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt3647998"
+   },
+   {
+    "name": "The Lincoln Lawyer",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt13833978"
+   },
+   {
     "name": "Eastbound & Down",
     "category": "Séries",
     "url": "stremio:///detail/series/tt0866442"
-   },
-   {
-    "name": "Daredevil",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt3322312"
    },
    {
     "name": "Dexter: New Blood",
@@ -509,9 +509,9 @@
     "url": "stremio:///detail/series/tt14164730"
    },
    {
-    "name": "Charmed",
+    "name": "1883",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0158552"
+    "url": "stremio:///detail/series/tt13991232"
    }
   ]
  }

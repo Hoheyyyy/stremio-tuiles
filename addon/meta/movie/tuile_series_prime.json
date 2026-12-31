@@ -29,74 +29,9 @@
     "url": "stremio:///detail/series/tt11041332"
    },
    {
-    "name": "The Rainmaker",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt6151526"
-   },
-   {
     "name": "Stick",
     "category": "Séries",
     "url": "stremio:///detail/series/tt31710249"
-   },
-   {
-    "name": "Blade Runner 2099",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt18224594"
-   },
-   {
-    "name": "Joan",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt23541316"
-   },
-   {
-    "name": "Goliath",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt4687880"
-   },
-   {
-    "name": "Ordeal by Innocence",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt6118426"
-   },
-   {
-    "name": "Sorry for Your Loss",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt8000638"
-   },
-   {
-    "name": "Amandaland",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt33305711"
-   },
-   {
-    "name": "Mayfair Witches",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt15428778"
-   },
-   {
-    "name": "Mistletoe Murders",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt32378211"
-   },
-   {
-    "name": "Supernatural",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0460681"
-   },
-   {
-    "name": "The Lord of the Rings: The Rings of Power",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt7631058"
-   },
-   {
-    "name": "Peep Show",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0387764"
-   },
-   {
-    "name": "Saturday Night Live",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0072562"
    },
    {
     "name": "The Devil's Hour",
@@ -104,29 +39,49 @@
     "url": "stremio:///detail/series/tt14379784"
    },
    {
-    "name": "The Chosen",
+    "name": "Goliath",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt5622316"
+    "url": "stremio:///detail/series/tt4687880"
    },
    {
-    "name": "Millennium",
+    "name": "Joan",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt1634549"
+    "url": "stremio:///detail/series/tt23541316"
    },
    {
-    "name": "Sherlock & Daughter",
+    "name": "The Rainmaker",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt31322085"
+    "url": "stremio:///detail/series/tt6151526"
    },
    {
-    "name": "Reacher",
+    "name": "Blade Runner 2099",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt9288030"
+    "url": "stremio:///detail/series/tt18224594"
    },
    {
-    "name": "SpongeBob SquarePants",
+    "name": "Ordeal by Innocence",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0206512"
+    "url": "stremio:///detail/series/tt6118426"
+   },
+   {
+    "name": "The Lord of the Rings: The Rings of Power",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt7631058"
+   },
+   {
+    "name": "One Night in Idaho: The College Murders",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt32810392"
+   },
+   {
+    "name": "Mayfair Witches",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt15428778"
+   },
+   {
+    "name": "Amandaland",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt33305711"
    },
    {
     "name": "Carrie",
@@ -134,124 +89,14 @@
     "url": "stremio:///detail/series/tt11540908"
    },
    {
-    "name": "Mr. Bean",
+    "name": "The Chosen",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0096657"
+    "url": "stremio:///detail/series/tt5622316"
    },
    {
-    "name": "Beast Games",
+    "name": "Peep Show",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt31812476"
-   },
-   {
-    "name": "Person of Interest",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt1839578"
-   },
-   {
-    "name": "Chloe",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt14412362"
-   },
-   {
-    "name": "Downton Abbey",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt1606375"
-   },
-   {
-    "name": "Lonesome Dove",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0096639"
-   },
-   {
-    "name": "The First",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt7412482"
-   },
-   {
-    "name": "Motherland",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt6006350"
-   },
-   {
-    "name": "The Night Manager",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt1399664"
-   },
-   {
-    "name": "Cabin in the Woods",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt33343774"
-   },
-   {
-    "name": "Dwight in Shining Armor",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt8690580"
-   },
-   {
-    "name": "Gilmore Girls",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0238784"
-   },
-   {
-    "name": "Off Campus",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt33546863"
-   },
-   {
-    "name": "IRL Inn",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt40550741"
-   },
-   {
-    "name": "Time",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt13138834"
-   },
-   {
-    "name": "Hannibal",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt2243973"
-   },
-   {
-    "name": "Unforgotten",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt4192812"
-   },
-   {
-    "name": "Seeking Persephone",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt29666911"
-   },
-   {
-    "name": "The IT Crowd",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0487831"
-   },
-   {
-    "name": "Psych",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0491738"
-   },
-   {
-    "name": "The Expanse",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt3230854"
-   },
-   {
-    "name": "The Good Place",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt4955642"
-   },
-   {
-    "name": "Impossible Peace",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt9394532"
-   },
-   {
-    "name": "The Boys",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt1190634"
+    "url": "stremio:///detail/series/tt0387764"
    },
    {
     "name": "Sterling Point",
@@ -259,44 +104,59 @@
     "url": "stremio:///detail/series/tt35618070"
    },
    {
-    "name": "Fallout",
+    "name": "Millennium",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt12637874"
+    "url": "stremio:///detail/series/tt1634549"
    },
    {
-    "name": "Maxton Hall: The World Between Us",
+    "name": "Off Campus",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt27792190"
+    "url": "stremio:///detail/series/tt33546863"
    },
    {
-    "name": "12 Monkeys",
+    "name": "Supernatural",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt3148266"
+    "url": "stremio:///detail/series/tt0460681"
    },
    {
-    "name": "The Promised Land",
+    "name": "Chloe",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt21444192"
+    "url": "stremio:///detail/series/tt14412362"
    },
    {
-    "name": "Manhattan",
+    "name": "The IT Crowd",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt3231564"
+    "url": "stremio:///detail/series/tt0487831"
    },
    {
-    "name": "Alone",
+    "name": "Reacher",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt4803766"
+    "url": "stremio:///detail/series/tt9288030"
    },
    {
-    "name": "Family Guy",
+    "name": "The Night Manager",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0182576"
+    "url": "stremio:///detail/series/tt1399664"
    },
    {
-    "name": "All in the Family",
+    "name": "Sherlock & Daughter",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0066626"
+    "url": "stremio:///detail/series/tt31322085"
+   },
+   {
+    "name": "Dwight in Shining Armor",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt8690580"
+   },
+   {
+    "name": "Mr. Bean",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0096657"
+   },
+   {
+    "name": "Downton Abbey",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt1606375"
    },
    {
     "name": "The Rockford Files",
@@ -304,99 +164,69 @@
     "url": "stremio:///detail/series/tt0071042"
    },
    {
-    "name": "PAW Patrol",
+    "name": "The First",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt3121722"
+    "url": "stremio:///detail/series/tt7412482"
    },
    {
-    "name": "Frasier",
+    "name": "Unforgotten",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0106004"
+    "url": "stremio:///detail/series/tt4192812"
    },
    {
-    "name": "Animal Kingdom",
+    "name": "SpongeBob SquarePants",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt5574490"
+    "url": "stremio:///detail/series/tt0206512"
    },
    {
-    "name": "Hanno ucciso l'Uomo Ragno: La leggendaria storia degli 883",
+    "name": "IRL Inn",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt26545971"
+    "url": "stremio:///detail/series/tt40550741"
    },
    {
-    "name": "I've Got a Secret",
+    "name": "Fallout",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0044270"
+    "url": "stremio:///detail/series/tt12637874"
    },
    {
-    "name": "House",
+    "name": "Mistletoe Murders",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0412142"
+    "url": "stremio:///detail/series/tt32378211"
    },
    {
-    "name": "Ray Donovan",
+    "name": "Seeking Persephone",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt2249007"
+    "url": "stremio:///detail/series/tt29666911"
    },
    {
-    "name": "Wild Cards",
+    "name": "Gilmore Girls",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt29780951"
+    "url": "stremio:///detail/series/tt0238784"
    },
    {
-    "name": "Upload",
+    "name": "Cabin in the Woods",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt7826376"
+    "url": "stremio:///detail/series/tt33343774"
    },
    {
-    "name": "Limetown",
+    "name": "Person of Interest",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt9103772"
+    "url": "stremio:///detail/series/tt1839578"
    },
    {
-    "name": "Jujutsu Kaisen",
+    "name": "Motherland",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt12343534"
+    "url": "stremio:///detail/series/tt6006350"
    },
    {
-    "name": "Columbo",
+    "name": "Knowledge Iz King",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt1466074"
+    "url": "stremio:///detail/series/tt6920904"
    },
    {
-    "name": "Spider-Noir",
+    "name": "Psych",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt30460310"
-   },
-   {
-    "name": "American Horror Story",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt1844624"
-   },
-   {
-    "name": "The Summer I Turned Pretty",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt14016500"
-   },
-   {
-    "name": "The Odyssey",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0118414"
-   },
-   {
-    "name": "Fleabag",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt5687612"
-   },
-   {
-    "name": "P-Valley",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt9340526"
-   },
-   {
-    "name": "Mr. D",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt2128016"
+    "url": "stremio:///detail/series/tt0491738"
    },
    {
     "name": "Friday Night Lights",
@@ -404,34 +234,14 @@
     "url": "stremio:///detail/series/tt0758745"
    },
    {
-    "name": "Grimm",
+    "name": "Lonesome Dove",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt1830617"
+    "url": "stremio:///detail/series/tt0096639"
    },
    {
-    "name": "The Bridge",
+    "name": "Spider-Noir",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt2406376"
-   },
-   {
-    "name": "The Lincoln Lawyer",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt13833978"
-   },
-   {
-    "name": "Moonlighting",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0088571"
-   },
-   {
-    "name": "Everybody Loves Raymond",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0115167"
-   },
-   {
-    "name": "The Doctor Blake Mysteries",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt2375720"
+    "url": "stremio:///detail/series/tt30460310"
    },
    {
     "name": "The Middle",
@@ -439,34 +249,94 @@
     "url": "stremio:///detail/series/tt1442464"
    },
    {
-    "name": "Snowpiercer",
+    "name": "12 Monkeys",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt6156584"
+    "url": "stremio:///detail/series/tt3148266"
    },
    {
-    "name": "MI-5",
+    "name": "Alone",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0160904"
+    "url": "stremio:///detail/series/tt4803766"
    },
    {
-    "name": "Desperate Housewives",
+    "name": "Animal Kingdom",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0410975"
+    "url": "stremio:///detail/series/tt5574490"
    },
    {
-    "name": "Bait",
+    "name": "The Good Place",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt32252887"
+    "url": "stremio:///detail/series/tt4955642"
    },
    {
-    "name": "The Tudors",
+    "name": "Beast Games",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0758790"
+    "url": "stremio:///detail/series/tt31812476"
    },
    {
-    "name": "Fringe",
+    "name": "Hanno ucciso l'Uomo Ragno: La leggendaria storia degli 883",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt1119644"
+    "url": "stremio:///detail/series/tt26545971"
+   },
+   {
+    "name": "Time",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt13138834"
+   },
+   {
+    "name": "Dead Like Me",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0348913"
+   },
+   {
+    "name": "American Horror Story",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt1844624"
+   },
+   {
+    "name": "Everybody Loves Raymond",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0115167"
+   },
+   {
+    "name": "PAW Patrol",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt3121722"
+   },
+   {
+    "name": "Moonlighting",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0088571"
+   },
+   {
+    "name": "Fleabag",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt5687612"
+   },
+   {
+    "name": "A Small Light",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt17921714"
+   },
+   {
+    "name": "The Expanse",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt3230854"
+   },
+   {
+    "name": "The Terminal List",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt11743610"
+   },
+   {
+    "name": "The Summer I Turned Pretty",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt14016500"
+   },
+   {
+    "name": "Family Guy",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0182576"
    },
    {
     "name": "Criminal Minds",
@@ -474,9 +344,94 @@
     "url": "stremio:///detail/series/tt0452046"
    },
    {
-    "name": "Poldark",
+    "name": "Columbo",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt3636060"
+    "url": "stremio:///detail/series/tt1466074"
+   },
+   {
+    "name": "Ghost in the Shell: Stand Alone Complex",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0346314"
+   },
+   {
+    "name": "All in the Family",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0066626"
+   },
+   {
+    "name": "Limetown",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt9103772"
+   },
+   {
+    "name": "Maxton Hall: The World Between Us",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt27792190"
+   },
+   {
+    "name": "Manhattan",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt3231564"
+   },
+   {
+    "name": "The Dick Van Dyke Show",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0054533"
+   },
+   {
+    "name": "Upload",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt7826376"
+   },
+   {
+    "name": "The 100",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt2661044"
+   },
+   {
+    "name": "The Bridge",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt2406376"
+   },
+   {
+    "name": "Wild Cards",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt29780951"
+   },
+   {
+    "name": "Merlin",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt1199099"
+   },
+   {
+    "name": "House",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0412142"
+   },
+   {
+    "name": "Snowpiercer",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt6156584"
+   },
+   {
+    "name": "Hannibal",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt2243973"
+   },
+   {
+    "name": "Wallace & Gromit",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt31461947"
+   },
+   {
+    "name": "The Boys",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt1190634"
+   },
+   {
+    "name": "Miss Scarlet",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt8270592"
    },
    {
     "name": "The Ghost in the Shell",
@@ -484,9 +439,59 @@
     "url": "stremio:///detail/series/tt36517689"
    },
    {
-    "name": "The Audacity",
+    "name": "Monk",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt26459667"
+    "url": "stremio:///detail/series/tt0312172"
+   },
+   {
+    "name": "Ray Donovan",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt2249007"
+   },
+   {
+    "name": "Samurai Jack",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0278238"
+   },
+   {
+    "name": "Impossible Peace",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt9394532"
+   },
+   {
+    "name": "Dark Winds",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt15017118"
+   },
+   {
+    "name": "Mr. D",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt2128016"
+   },
+   {
+    "name": "Shetland",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt2396135"
+   },
+   {
+    "name": "Fringe",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt1119644"
+   },
+   {
+    "name": "Panchayat",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt12004706"
+   },
+   {
+    "name": "Bones",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0460627"
+   },
+   {
+    "name": "Interview with the Vampire",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt3960394"
    },
    {
     "name": "Secret War",
@@ -494,19 +499,14 @@
     "url": "stremio:///detail/series/tt2180013"
    },
    {
-    "name": "Young Sherlock",
+    "name": "The Shield",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt8599532"
+    "url": "stremio:///detail/series/tt0286486"
    },
    {
-    "name": "The Bob Newhart Show",
+    "name": "The Black Adder",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0068049"
-   },
-   {
-    "name": "Stargate SG-1",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0118480"
+    "url": "stremio:///detail/series/tt0084988"
    }
   ]
  }
