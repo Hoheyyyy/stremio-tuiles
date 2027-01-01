@@ -14,24 +14,24 @@
     "url": "stremio:///discover/https%3A%2F%2F7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club%2FbmZ4LGRucCxhbXAsaGJtLGF0cCxjcGQ6OkZSOjE3OTg0OTI4MjAyNjc6MDowOg%253D%253D%2Fmanifest.json/movie/hbm"
    },
    {
-    "name": "Harry Potter and the Sorcerer's Stone",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0241527"
-   },
-   {
     "name": "The Lord of the Rings: The Fellowship of the Ring",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0120737"
    },
    {
-    "name": "Dirty Harry",
+    "name": "Harry Potter and the Sorcerer's Stone",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt0066999"
+    "url": "stremio:///detail/movie/tt0241527"
    },
    {
-    "name": "Fantastic Beasts: The Secrets of Dumbledore",
+    "name": "The Prestige",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt4123432"
+    "url": "stremio:///detail/movie/tt0482571"
+   },
+   {
+    "name": "Harry Potter and the Half-Blood Prince: Full-Cast Edition - Book 6",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt32397749"
    },
    {
     "name": "Harry Potter and the Goblet of Fire",
@@ -49,11 +49,6 @@
     "url": "stremio:///detail/movie/tt32397687"
    },
    {
-    "name": "etalk Presents: Fantastic Beasts and Where to Find Them",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt9073564"
-   },
-   {
     "name": "Harry Potter and the Order of the Phoenix",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0373889"
@@ -64,59 +59,9 @@
     "url": "stremio:///detail/movie/tt0133093"
    },
    {
-    "name": "The Prestige",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0482571"
-   },
-   {
-    "name": "Harry Potter and the Half-Blood Prince: Full-Cast Edition - Book 6",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt32397749"
-   },
-   {
     "name": "Motherless Brooklyn",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0385887"
-   },
-   {
-    "name": "Sudden Impact",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0086383"
-   },
-   {
-    "name": "Fantastic Beasts: The Crimes of Grindelwald",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt4123430"
-   },
-   {
-    "name": "Magnum Force",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0070355"
-   },
-   {
-    "name": "The Inventor: Out for Blood in Silicon Valley",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt8488126"
-   },
-   {
-    "name": "Green Lantern",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt1133985"
-   },
-   {
-    "name": "Barbie",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt1517268"
-   },
-   {
-    "name": "The Lord of the Rings: The Two Towers",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0167261"
-   },
-   {
-    "name": "The Enforcer",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0074483"
    },
    {
     "name": "Harry Potter and the Deathly Hallows: Part 2",
@@ -124,59 +69,39 @@
     "url": "stremio:///detail/movie/tt1201607"
    },
    {
-    "name": "The Father",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt10272386"
-   },
-   {
     "name": "Harry Potter and the Deathly Hallows: Part 1",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0926084"
    },
    {
-    "name": "The Infiltrator",
+    "name": "Fantastic Beasts: The Crimes of Grindelwald",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt1355631"
+    "url": "stremio:///detail/movie/tt4123430"
    },
    {
-    "name": "The Dark Knight Rises",
+    "name": "Sudden Impact",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt1345836"
+    "url": "stremio:///detail/movie/tt0086383"
    },
    {
-    "name": "The Gentlemen",
+    "name": "Fantastic Beasts and Where to Find Them",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt8367814"
+    "url": "stremio:///detail/movie/tt3183660"
    },
    {
-    "name": "Inception",
+    "name": "The Bucket List",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt1375666"
+    "url": "stremio:///detail/movie/tt0825232"
    },
    {
-    "name": "Unpregnant",
+    "name": "Dirty Harry",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt10556022"
+    "url": "stremio:///detail/movie/tt0066999"
    },
    {
-    "name": "Full Metal Jacket",
+    "name": "Green Lantern",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt0093058"
-   },
-   {
-    "name": "Meg 2: The Trench",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt9224104"
-   },
-   {
-    "name": "Wonka",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt6166392"
-   },
-   {
-    "name": "Sully",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt3263904"
+    "url": "stremio:///detail/movie/tt1133985"
    },
    {
     "name": "The Notebook",
@@ -184,14 +109,109 @@
     "url": "stremio:///detail/movie/tt0332280"
    },
    {
+    "name": "Fantastic Beasts: The Secrets of Dumbledore",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt4123432"
+   },
+   {
+    "name": "Magnum Force",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0070355"
+   },
+   {
+    "name": "The Lord of the Rings: The Two Towers",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0167261"
+   },
+   {
+    "name": "Edge of Tomorrow",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1631867"
+   },
+   {
+    "name": "The Infiltrator",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1355631"
+   },
+   {
+    "name": "The Enforcer",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0074483"
+   },
+   {
+    "name": "The Gentlemen",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt8367814"
+   },
+   {
+    "name": "The Inventor: Out for Blood in Silicon Valley",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt8488126"
+   },
+   {
+    "name": "Inception",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1375666"
+   },
+   {
+    "name": "The Father",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt10272386"
+   },
+   {
+    "name": "The Hangover",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1119646"
+   },
+   {
+    "name": "Unpregnant",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt10556022"
+   },
+   {
+    "name": "The Last Samurai",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0325710"
+   },
+   {
+    "name": "Meg 2: The Trench",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt9224104"
+   },
+   {
+    "name": "Full Metal Jacket",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0093058"
+   },
+   {
+    "name": "Barbie",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1517268"
+   },
+   {
+    "name": "Sully",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt3263904"
+   },
+   {
     "name": "Taking Chance",
     "category": "Films",
     "url": "stremio:///detail/movie/tt1019454"
    },
    {
-    "name": "The Bucket List",
+    "name": "Dunkirk",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt0825232"
+    "url": "stremio:///detail/movie/tt5013056"
+   },
+   {
+    "name": "Knives Out",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt8946378"
+   },
+   {
+    "name": "Stuart: A Life Backwards",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0853153"
    },
    {
     "name": "The Little Things",
@@ -204,19 +224,19 @@
     "url": "stremio:///detail/movie/tt11540284"
    },
    {
-    "name": "Stuart: A Life Backwards",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0853153"
-   },
-   {
     "name": "Zack Snyder's Justice League",
     "category": "Films",
     "url": "stremio:///detail/movie/tt12361974"
    },
    {
-    "name": "Margin Call",
+    "name": "The Dark Knight Rises",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt1615147"
+    "url": "stremio:///detail/movie/tt1345836"
+   },
+   {
+    "name": "Wonka",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt6166392"
    },
    {
     "name": "A Christmas Story Christmas",
@@ -224,9 +244,14 @@
     "url": "stremio:///detail/movie/tt17220704"
    },
    {
-    "name": "Edge of Tomorrow",
+    "name": "2001: A Space Odyssey",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt1631867"
+    "url": "stremio:///detail/movie/tt0062622"
+   },
+   {
+    "name": "Margin Call",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1615147"
    },
    {
     "name": "Another Round",
@@ -244,14 +269,19 @@
     "url": "stremio:///detail/movie/tt1386697"
    },
    {
+    "name": "Dune",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1160419"
+   },
+   {
     "name": "Leviathan",
     "category": "Films",
     "url": "stremio:///detail/movie/tt2802154"
    },
    {
-    "name": "The Hangover",
+    "name": "Tour de Pharmacy",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt1119646"
+    "url": "stremio:///detail/movie/tt5886510"
    },
    {
     "name": "Loveless",
@@ -259,19 +289,9 @@
     "url": "stremio:///detail/movie/tt6304162"
    },
    {
-    "name": "The Last Samurai",
+    "name": "The Fugitive",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt0325710"
-   },
-   {
-    "name": "Godzilla",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0831387"
-   },
-   {
-    "name": "Dunkirk",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt5013056"
+    "url": "stremio:///detail/movie/tt0106977"
    },
    {
     "name": "Just Mercy",
@@ -289,11 +309,6 @@
     "url": "stremio:///detail/movie/tt6334354"
    },
    {
-    "name": "2001: A Space Odyssey",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0062622"
-   },
-   {
     "name": "Braven",
     "category": "Films",
     "url": "stremio:///detail/movie/tt5001754"
@@ -304,24 +319,24 @@
     "url": "stremio:///detail/movie/tt0158983"
    },
    {
-    "name": "Deadwood: The Movie",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt4943998"
-   },
-   {
     "name": "A Girl in the River: The Price of Forgiveness",
     "category": "Films",
     "url": "stremio:///detail/movie/tt5144072"
    },
    {
-    "name": "The Bodyguard",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0103855"
-   },
-   {
     "name": "Life of Crime 1984-2020",
     "category": "Films",
     "url": "stremio:///detail/movie/tt15119154"
+   },
+   {
+    "name": "Deadwood: The Movie",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt4943998"
+   },
+   {
+    "name": "The Bodyguard",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0103855"
    },
    {
     "name": "Justice League",
@@ -344,6 +359,11 @@
     "url": "stremio:///detail/movie/tt1598778"
    },
    {
+    "name": "A Most Violent Year",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt2937898"
+   },
+   {
     "name": "I See You",
     "category": "Films",
     "url": "stremio:///detail/movie/tt6079516"
@@ -352,11 +372,6 @@
     "name": "Joker",
     "category": "Films",
     "url": "stremio:///detail/movie/tt7286456"
-   },
-   {
-    "name": "A Most Violent Year",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt2937898"
    },
    {
     "name": "Harry Potter 20th Anniversary: Return to Hogwarts",
@@ -369,9 +384,9 @@
     "url": "stremio:///detail/movie/tt0031381"
    },
    {
-    "name": "Elvis",
+    "name": "Batman Begins",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt3704428"
+    "url": "stremio:///detail/movie/tt0372784"
    },
    {
     "name": "Next Door",
@@ -379,9 +394,9 @@
     "url": "stremio:///detail/movie/tt11080676"
    },
    {
-    "name": "10,000 BC",
+    "name": "Elvis",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt0443649"
+    "url": "stremio:///detail/movie/tt3704428"
    },
    {
     "name": "The Intern",
@@ -389,9 +404,14 @@
     "url": "stremio:///detail/movie/tt2361509"
    },
    {
-    "name": "Sherlock Holmes",
+    "name": "Evil Dead Rise",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt0988045"
+    "url": "stremio:///detail/movie/tt13345606"
+   },
+   {
+    "name": "Charlie and the Chocolate Factory",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0367594"
    },
    {
     "name": "Aquaman and the Lost Kingdom",
@@ -399,24 +419,24 @@
     "url": "stremio:///detail/movie/tt9663764"
    },
    {
-    "name": "The Fugitive",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0106977"
-   },
-   {
-    "name": "Frequency",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0186151"
-   },
-   {
     "name": "Force Majeure",
     "category": "Films",
     "url": "stremio:///detail/movie/tt2121382"
    },
    {
+    "name": "Sherlock Holmes",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0988045"
+   },
+   {
     "name": "The Dark and the Wicked",
     "category": "Films",
     "url": "stremio:///detail/movie/tt10229558"
+   },
+   {
+    "name": "Frequency",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0186151"
    },
    {
     "name": "The Man from U.N.C.L.E.",
@@ -439,24 +459,14 @@
     "url": "stremio:///detail/movie/tt14810616"
    },
    {
-    "name": "Don't Worry Darling",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt10731256"
-   },
-   {
     "name": "The Iron Lady",
     "category": "Films",
     "url": "stremio:///detail/movie/tt1007029"
    },
    {
-    "name": "Evil Dead Rise",
+    "name": "Don't Worry Darling",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt13345606"
-   },
-   {
-    "name": "Knives Out",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt8946378"
+    "url": "stremio:///detail/movie/tt10731256"
    },
    {
     "name": "Pride",
@@ -469,29 +479,19 @@
     "url": "stremio:///detail/movie/tt0242653"
    },
    {
-    "name": "Godzilla vs. Kong",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt5034838"
-   },
-   {
-    "name": "Batman Begins",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt0372784"
-   },
-   {
     "name": "Friends: The Reunion",
     "category": "Films",
     "url": "stremio:///detail/movie/tt11337862"
    },
    {
-    "name": "V for Vendetta",
+    "name": "Godzilla vs. Kong",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt0434409"
+    "url": "stremio:///detail/movie/tt5034838"
    },
    {
-    "name": "Girl",
+    "name": "Behind the Candelabra",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt8254556"
+    "url": "stremio:///detail/movie/tt1291580"
    },
    {
     "name": "Wonder Woman",
@@ -499,9 +499,9 @@
     "url": "stremio:///detail/movie/tt0451279"
    },
    {
-    "name": "The Road Warrior",
+    "name": "V for Vendetta",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt0082694"
+    "url": "stremio:///detail/movie/tt0434409"
    },
    {
     "name": "Elephant",
@@ -509,9 +509,9 @@
     "url": "stremio:///detail/movie/tt0363589"
    },
    {
-    "name": "Blade",
+    "name": "The Road Warrior",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt0120611"
+    "url": "stremio:///detail/movie/tt0082694"
    }
   ]
  }

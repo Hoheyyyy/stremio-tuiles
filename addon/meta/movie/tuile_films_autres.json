@@ -14,11 +14,6 @@
     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top"
    },
    {
-    "name": "Dune",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt1160419"
-   },
-   {
     "name": "The Odyssey",
     "category": "Films",
     "url": "stremio:///detail/movie/tt33764258"
@@ -49,6 +44,16 @@
     "url": "stremio:///detail/movie/tt22084616"
    },
    {
+    "name": "Home Alone 2: Lost in New York",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0104431"
+   },
+   {
+    "name": "The Holiday",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0457939"
+   },
+   {
     "name": "The Hunger Games: Sunrise on the Reaping",
     "category": "Films",
     "url": "stremio:///detail/movie/tt32558705"
@@ -59,14 +64,14 @@
     "url": "stremio:///detail/movie/tt38773219"
    },
    {
+    "name": "How the Grinch Stole Christmas",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0170016"
+   },
+   {
     "name": "A Christmas Story",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0085334"
-   },
-   {
-    "name": "'Tis So Sweet",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt38884617"
    },
    {
     "name": "Unforgiven",
@@ -77,11 +82,6 @@
     "name": "Wildwood",
     "category": "Films",
     "url": "stremio:///detail/movie/tt2056785"
-   },
-   {
-    "name": "Avengers: Endgame",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt4154796"
    },
    {
     "name": "Club Kid",
@@ -114,11 +114,6 @@
     "url": "stremio:///detail/movie/tt14173636"
    },
    {
-    "name": "The Bodyguard",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt6611324"
-   },
-   {
     "name": "A Dog's Perfect Christmas",
     "category": "Films",
     "url": "stremio:///detail/movie/tt38515310"
@@ -134,9 +129,14 @@
     "url": "stremio:///detail/movie/tt31450459"
    },
    {
-    "name": "The Fantastic Four: First Steps",
+    "name": "The Santa Clause",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt10676052"
+    "url": "stremio:///detail/movie/tt0111070"
+   },
+   {
+    "name": "The Grinch",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt2709692"
    },
    {
     "name": "The Good, the Bad and the Ugly",
@@ -159,11 +159,6 @@
     "url": "stremio:///detail/movie/tt0111161"
    },
    {
-    "name": "Avengers: Infinity War",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt4154756"
-   },
-   {
     "name": "Juror #2",
     "category": "Films",
     "url": "stremio:///detail/movie/tt27403986"
@@ -184,7 +179,7 @@
     "url": "stremio:///detail/movie/tt0295297"
    },
    {
-    "name": "Focker-In-Law",
+    "name": "Focker In-Law",
     "category": "Films",
     "url": "stremio:///detail/movie/tt34966140"
    },
@@ -234,11 +229,6 @@
     "url": "stremio:///detail/movie/tt35410859"
    },
    {
-    "name": "Breeder",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt9213874"
-   },
-   {
     "name": "Fatherland",
     "category": "Films",
     "url": "stremio:///detail/movie/tt37304295"
@@ -264,11 +254,6 @@
     "url": "stremio:///detail/movie/tt0068646"
    },
    {
-    "name": "Sense and Sensibility",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt13609648"
-   },
-   {
     "name": "Jumanji",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0113497"
@@ -282,6 +267,11 @@
     "name": "The Dark Knight",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0468569"
+   },
+   {
+    "name": "Krampus",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt3850590"
    },
    {
     "name": "How to Rob a Bank",
@@ -304,9 +294,9 @@
     "url": "stremio:///detail/movie/tt7984734"
    },
    {
-    "name": "By Any Means",
+    "name": "The Best Christmas Pageant Ever",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt34379051"
+    "url": "stremio:///detail/movie/tt2347285"
    },
    {
     "name": "Runner",
@@ -314,19 +304,9 @@
     "url": "stremio:///detail/movie/tt31349844"
    },
    {
-    "name": "Whalefall",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt28535715"
-   },
-   {
     "name": "One Night Only",
     "category": "Films",
     "url": "stremio:///detail/movie/tt37853455"
-   },
-   {
-    "name": "Mission: Impossible - The Final Reckoning",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt9603208"
    },
    {
     "name": "A Christmas Carol",
@@ -339,14 +319,9 @@
     "url": "stremio:///detail/movie/tt35298123"
    },
    {
-    "name": "Superman",
+    "name": "Sense and Sensibility",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt5950044"
-   },
-   {
-    "name": "Merry Christmas Aubrey Flint",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt19499670"
+    "url": "stremio:///detail/movie/tt13609648"
    },
    {
     "name": "Tony",
@@ -357,6 +332,11 @@
     "name": "Pressure",
     "category": "Films",
     "url": "stremio:///detail/movie/tt32547691"
+   },
+   {
+    "name": "Steps",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt14413964"
    },
    {
     "name": "Thor: Love and Thunder",
@@ -374,11 +354,6 @@
     "url": "stremio:///detail/movie/tt33296751"
    },
    {
-    "name": "Oppenheimer",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt15398776"
-   },
-   {
     "name": "Avengers: Age of Ultron",
     "category": "Films",
     "url": "stremio:///detail/movie/tt2395427"
@@ -394,9 +369,19 @@
     "url": "stremio:///detail/movie/tt0414387"
    },
    {
+    "name": "Spider-Man: No Way Home",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt10872600"
+   },
+   {
     "name": "The Lord of the Rings: The Return of the King",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0167260"
+   },
+   {
+    "name": "Superman",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt5950044"
    },
    {
     "name": "The Invisible Guest",
@@ -404,19 +389,19 @@
     "url": "stremio:///detail/movie/tt4857264"
    },
    {
+    "name": "By Any Means",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt34379051"
+   },
+   {
     "name": "Shang-Chi and the Legend of the Ten Rings",
     "category": "Films",
     "url": "stremio:///detail/movie/tt9376612"
    },
    {
-    "name": "Iron Man",
+    "name": "Oppenheimer",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt0371746"
-   },
-   {
-    "name": "All of a Sudden",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt36834996"
+    "url": "stremio:///detail/movie/tt15398776"
    },
    {
     "name": "Pulp Fiction",
@@ -429,9 +414,9 @@
     "url": "stremio:///detail/movie/tt10545296"
    },
    {
-    "name": "Klara and the Sun",
+    "name": "In the Grey",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt14371256"
+    "url": "stremio:///detail/movie/tt27681354"
    },
    {
     "name": "Eyes Wide Shut",
@@ -444,19 +429,19 @@
     "url": "stremio:///detail/movie/tt3281548"
    },
    {
-    "name": "In the Grey",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt27681354"
-   },
-   {
     "name": "The Social Reckoning",
     "category": "Films",
     "url": "stremio:///detail/movie/tt37510326"
    },
    {
-    "name": "Fight Club",
+    "name": "Breeder",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt0137523"
+    "url": "stremio:///detail/movie/tt9213874"
+   },
+   {
+    "name": "Whalefall",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt28535715"
    },
    {
     "name": "A Fistful of Dollars",
@@ -489,19 +474,14 @@
     "url": "stremio:///detail/movie/tt4513678"
    },
    {
-    "name": "Gifted",
+    "name": "All of a Sudden",
     "category": "Films",
-    "url": "stremio:///detail/movie/tt4481414"
+    "url": "stremio:///detail/movie/tt36834996"
    },
    {
     "name": "Incendies",
     "category": "Films",
     "url": "stremio:///detail/movie/tt1255953"
-   },
-   {
-    "name": "The Uprising",
-    "category": "Films",
-    "url": "stremio:///detail/movie/tt36983905"
    },
    {
     "name": "Buddy",
@@ -512,6 +492,26 @@
     "name": "The Family Man",
     "category": "Films",
     "url": "stremio:///detail/movie/tt0218967"
+   },
+   {
+    "name": "Captain America: The First Avenger",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt0458339"
+   },
+   {
+    "name": "How to Train Your Dragon",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt26743210"
+   },
+   {
+    "name": "Shutter Island",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1130884"
+   },
+   {
+    "name": "Good Luck, Have Fun, Don't Die",
+    "category": "Films",
+    "url": "stremio:///detail/movie/tt1341338"
    }
   ]
  }
