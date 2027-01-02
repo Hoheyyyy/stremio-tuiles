@@ -14,9 +14,9 @@
     "url": "stremio:///discover/https%3A%2F%2F7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club%2FbmZ4LGRucCxhbXAsaGJtLGF0cCxjcGQ6OkZSOjE3OTg0OTI4MjAyNjc6MDowOg%253D%253D%2Fmanifest.json/series/hbm"
    },
    {
-    "name": "Rogue Heroes",
+    "name": "Person of Interest",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt10405370"
+    "url": "stremio:///detail/series/tt1839578"
    },
    {
     "name": "True Detective",
@@ -29,14 +29,29 @@
     "url": "stremio:///detail/series/tt2401256"
    },
    {
+    "name": "C.B. Strike",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt4276618"
+   },
+   {
+    "name": "Rogue Heroes",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt10405370"
+   },
+   {
     "name": "Schitt's Creek",
     "category": "Séries",
     "url": "stremio:///detail/series/tt3526078"
    },
    {
-    "name": "The Gilded Age",
+    "name": "The White Lotus",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt4406178"
+    "url": "stremio:///detail/series/tt13406094"
+   },
+   {
+    "name": "One Tree Hill",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0368530"
    },
    {
     "name": "Dream Raider",
@@ -49,99 +64,9 @@
     "url": "stremio:///detail/series/tt0898266"
    },
    {
-    "name": "One Tree Hill",
+    "name": "The Gilded Age",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0368530"
-   },
-   {
-    "name": "Hacks",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt11815682"
-   },
-   {
-    "name": "Young Sheldon",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt6226232"
-   },
-   {
-    "name": "Person of Interest",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt1839578"
-   },
-   {
-    "name": "Succession",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt7660850"
-   },
-   {
-    "name": "The White Lotus",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt13406094"
-   },
-   {
-    "name": "The Wire",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0306414"
-   },
-   {
-    "name": "Tokyo Vice",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt2887954"
-   },
-   {
-    "name": "The Last of Us",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt3581920"
-   },
-   {
-    "name": "Downton Abbey",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt1606375"
-   },
-   {
-    "name": "Smallville",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0279600"
-   },
-   {
-    "name": "The Tower",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt14364876"
-   },
-   {
-    "name": "The Outsider",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt8550800"
-   },
-   {
-    "name": "The Vampire Diaries",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt1405406"
-   },
-   {
-    "name": "Hung",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt1229413"
-   },
-   {
-    "name": "The Leftovers",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt2699128"
-   },
-   {
-    "name": "Friends",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0108778"
-   },
-   {
-    "name": "Vice Principals",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt3766376"
-   },
-   {
-    "name": "Flight of the Conchords",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0863046"
+    "url": "stremio:///detail/series/tt4406178"
    },
    {
     "name": "Barry",
@@ -149,9 +74,34 @@
     "url": "stremio:///detail/series/tt5348176"
    },
    {
+    "name": "Hacks",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt11815682"
+   },
+   {
     "name": "The Mentalist",
     "category": "Séries",
     "url": "stremio:///detail/series/tt1196946"
+   },
+   {
+    "name": "Rick and Morty",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt2861424"
+   },
+   {
+    "name": "The Outsider",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt8550800"
+   },
+   {
+    "name": "The Last of Us",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt3581920"
+   },
+   {
+    "name": "The Wire",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0306414"
    },
    {
     "name": "Sherlock",
@@ -159,89 +109,19 @@
     "url": "stremio:///detail/series/tt1475582"
    },
    {
-    "name": "Arrow",
+    "name": "The Fall",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt2193021"
+    "url": "stremio:///detail/series/tt2294189"
    },
    {
-    "name": "Des",
+    "name": "The Vampire Diaries",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt11656892"
+    "url": "stremio:///detail/series/tt1405406"
    },
    {
-    "name": "Years and Years",
+    "name": "Young Sheldon",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt8694364"
-   },
-   {
-    "name": "Over the Garden Wall",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt3718778"
-   },
-   {
-    "name": "Extras",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0445114"
-   },
-   {
-    "name": "Shameless",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt1586680"
-   },
-   {
-    "name": "The Middle",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt1442464"
-   },
-   {
-    "name": "It's a Sin",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt9140342"
-   },
-   {
-    "name": "Angels in America",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0318997"
-   },
-   {
-    "name": "The O.C.",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0362359"
-   },
-   {
-    "name": "Peacemaker",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt13146488"
-   },
-   {
-    "name": "His Dark Materials",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt5607976"
-   },
-   {
-    "name": "Spy/Master",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt22325698"
-   },
-   {
-    "name": "Todos mienten",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt13195218"
-   },
-   {
-    "name": "The Disappearance",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt9399222"
-   },
-   {
-    "name": "Carnivàle",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0319969"
-   },
-   {
-    "name": "Silicon Valley",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt2575988"
+    "url": "stremio:///detail/series/tt6226232"
    },
    {
     "name": "Sharp Objects",
@@ -249,119 +129,34 @@
     "url": "stremio:///detail/series/tt2649356"
    },
    {
-    "name": "The Originals",
+    "name": "Silicon Valley",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt2632424"
+    "url": "stremio:///detail/series/tt2575988"
    },
    {
-    "name": "Motherland",
+    "name": "Banshee",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt6006350"
+    "url": "stremio:///detail/series/tt2017109"
    },
    {
-    "name": "Mrs. Davis",
+    "name": "The Tower",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt14759574"
+    "url": "stremio:///detail/series/tt14364876"
    },
    {
-    "name": "Saturday Night Live",
+    "name": "Euphoria",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0072562"
+    "url": "stremio:///detail/series/tt8772296"
    },
    {
-    "name": "The Fall",
+    "name": "Over the Garden Wall",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt2294189"
+    "url": "stremio:///detail/series/tt3718778"
    },
    {
-    "name": "Gomorrah",
+    "name": "Peacemaker",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt2049116"
-   },
-   {
-    "name": "True Blood",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0844441"
-   },
-   {
-    "name": "Sex and the City",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0159206"
-   },
-   {
-    "name": "Somebody Somewhere",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt12759100"
-   },
-   {
-    "name": "House of Saddam",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0936453"
-   },
-   {
-    "name": "Big Little Lies",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt3920596"
-   },
-   {
-    "name": "The Little Drummer Girl",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt7598448"
-   },
-   {
-    "name": "Two and a Half Men",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0369179"
-   },
-   {
-    "name": "The Young Pope",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt3655448"
-   },
-   {
-    "name": "García!",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt14599306"
-   },
-   {
-    "name": "Veep",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt1759761"
-   },
-   {
-    "name": "Olive Kitteridge",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt3012698"
-   },
-   {
-    "name": "Peppa Pig",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0426769"
-   },
-   {
-    "name": "Girls",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt1723816"
-   },
-   {
-    "name": "Adventure Time",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt1305826"
-   },
-   {
-    "name": "This Is Going to Hurt",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt8681148"
-   },
-   {
-    "name": "I May Destroy You",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt11204260"
-   },
-   {
-    "name": "The Staircase",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt11324406"
+    "url": "stremio:///detail/series/tt13146488"
    },
    {
     "name": "Supernatural",
@@ -369,39 +164,89 @@
     "url": "stremio:///detail/series/tt0460681"
    },
    {
-    "name": "The Righteous Gemstones",
+    "name": "Hung",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt8634332"
+    "url": "stremio:///detail/series/tt1229413"
    },
    {
-    "name": "Five Days",
+    "name": "Shameless",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0840094"
+    "url": "stremio:///detail/series/tt1586680"
    },
    {
-    "name": "Mare of Easttown",
+    "name": "The West Wing",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt10155688"
+    "url": "stremio:///detail/series/tt0200276"
    },
    {
-    "name": "The Fresh Prince of Bel-Air",
+    "name": "Vice Principals",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0098800"
+    "url": "stremio:///detail/series/tt3766376"
    },
    {
-    "name": "The Knick",
+    "name": "Smallville",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt2937900"
+    "url": "stremio:///detail/series/tt0279600"
    },
    {
-    "name": "Bookie",
+    "name": "The Rehearsal",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt22485826"
+    "url": "stremio:///detail/series/tt10802170"
    },
    {
-    "name": "The Undoing",
+    "name": "Flight of the Conchords",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt8134470"
+    "url": "stremio:///detail/series/tt0863046"
+   },
+   {
+    "name": "His Dark Materials",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt5607976"
+   },
+   {
+    "name": "The O.C.",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0362359"
+   },
+   {
+    "name": "Des",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt11656892"
+   },
+   {
+    "name": "Succession",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt7660850"
+   },
+   {
+    "name": "It's a Sin",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt9140342"
+   },
+   {
+    "name": "Veep",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt1759761"
+   },
+   {
+    "name": "Six Feet Under",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0248654"
+   },
+   {
+    "name": "The Originals",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt2632424"
+   },
+   {
+    "name": "Sex and the City",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0159206"
+   },
+   {
+    "name": "Fireman Sam",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0329829"
    },
    {
     "name": "The Newsroom",
@@ -409,14 +254,219 @@
     "url": "stremio:///detail/series/tt1870479"
    },
    {
+    "name": "Todos mienten",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt13195218"
+   },
+   {
+    "name": "Angels in America",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0318997"
+   },
+   {
+    "name": "Extras",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0445114"
+   },
+   {
+    "name": "Game of Thrones",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0944947"
+   },
+   {
+    "name": "Two and a Half Men",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0369179"
+   },
+   {
+    "name": "Spy/Master",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt22325698"
+   },
+   {
+    "name": "The Middle",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt1442464"
+   },
+   {
+    "name": "Warrior",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt5743796"
+   },
+   {
+    "name": "The Disappearance",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt9399222"
+   },
+   {
+    "name": "Big Little Lies",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt3920596"
+   },
+   {
+    "name": "Tokyo Vice",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt2887954"
+   },
+   {
+    "name": "The Knick",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt2937900"
+   },
+   {
+    "name": "Curb Your Enthusiasm",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0264235"
+   },
+   {
+    "name": "Motherland",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt6006350"
+   },
+   {
+    "name": "True Blood",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0844441"
+   },
+   {
+    "name": "Friends",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0108778"
+   },
+   {
+    "name": "Arrow",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt2193021"
+   },
+   {
+    "name": "Mare of Easttown",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt10155688"
+   },
+   {
+    "name": "Saturday Night Live",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0072562"
+   },
+   {
+    "name": "The Young Pope",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt3655448"
+   },
+   {
+    "name": "Mrs. Davis",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt14759574"
+   },
+   {
+    "name": "Top of the Lake",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt2103085"
+   },
+   {
+    "name": "House of Saddam",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0936453"
+   },
+   {
+    "name": "Gomorrah",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt2049116"
+   },
+   {
+    "name": "García!",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt14599306"
+   },
+   {
+    "name": "Somebody Somewhere",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt12759100"
+   },
+   {
+    "name": "The Little Drummer Girl",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt7598448"
+   },
+   {
+    "name": "Carnivàle",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0319969"
+   },
+   {
+    "name": "Peppa Pig",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0426769"
+   },
+   {
+    "name": "This Is Going to Hurt",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt8681148"
+   },
+   {
+    "name": "The Staircase",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt11324406"
+   },
+   {
+    "name": "ER",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0108757"
+   },
+   {
+    "name": "The Righteous Gemstones",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt8634332"
+   },
+   {
+    "name": "I May Destroy You",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt11204260"
+   },
+   {
+    "name": "Adventure Time",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt1305826"
+   },
+   {
     "name": "All American",
     "category": "Séries",
     "url": "stremio:///detail/series/tt7414406"
    },
    {
+    "name": "Bookie",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt22485826"
+   },
+   {
+    "name": "Olive Kitteridge",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt3012698"
+   },
+   {
+    "name": "The Fresh Prince of Bel-Air",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0098800"
+   },
+   {
+    "name": "Rome",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt0384766"
+   },
+   {
     "name": "Kingdom of Dreams",
     "category": "Séries",
     "url": "stremio:///detail/series/tt22046582"
+   },
+   {
+    "name": "The Undoing",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt8134470"
+   },
+   {
+    "name": "Love & Death",
+    "category": "Séries",
+    "url": "stremio:///detail/series/tt14586350"
    },
    {
     "name": "Steven Universe",
@@ -429,24 +479,14 @@
     "url": "stremio:///detail/series/tt2771780"
    },
    {
-    "name": "Stax: Soulsville USA",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt19891206"
-   },
-   {
     "name": "Smiling Friends",
     "category": "Séries",
     "url": "stremio:///detail/series/tt12074628"
    },
    {
-    "name": "The Comeback",
+    "name": "Stax: Soulsville USA",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0434672"
-   },
-   {
-    "name": "Generation Kill",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0995832"
+    "url": "stremio:///detail/series/tt19891206"
    },
    {
     "name": "The Amazing World of Gumball",
@@ -454,64 +494,24 @@
     "url": "stremio:///detail/series/tt1942683"
    },
    {
-    "name": "Legacies",
+    "name": "Girls",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt8103070"
+    "url": "stremio:///detail/series/tt1723816"
    },
    {
-    "name": "The Sopranos",
+    "name": "Perry Mason",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt0141842"
+    "url": "stremio:///detail/series/tt2077823"
    },
    {
-    "name": "Ballers",
+    "name": "Wellington Paranormal",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt2891574"
+    "url": "stremio:///detail/series/tt6109562"
    },
    {
-    "name": "Looney Tunes Cartoons",
+    "name": "The Comeback",
     "category": "Séries",
-    "url": "stremio:///detail/series/tt8543208"
-   },
-   {
-    "name": "Full Circle",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt15303234"
-   },
-   {
-    "name": "Mr. Bean: The Animated Series",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0280277"
-   },
-   {
-    "name": "The Killing",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0826760"
-   },
-   {
-    "name": "The Sex Lives of College Girls",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt11212276"
-   },
-   {
-    "name": "Entourage",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt0387199"
-   },
-   {
-    "name": "The Cleaning Lady",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt11188682"
-   },
-   {
-    "name": "Treme",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt1279972"
-   },
-   {
-    "name": "Selena + Chef",
-    "category": "Séries",
-    "url": "stremio:///detail/series/tt12564744"
+    "url": "stremio:///detail/series/tt0434672"
    }
   ]
  }
